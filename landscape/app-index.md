@@ -1701,6 +1701,10 @@
 | MCP Turns Two, and Servers Now Send Instructions With Their Tools | — | 2026-11-27 | mcp, skills, protocol | https://blog.pebblous.ai/blog/mcp-turns-two-skills-over-mcp/en/ |  | 📖 daily 2026-11-27 — MCP 两周年：server 随工具下发使用说明，与 Claude Skills 路线合流 |
 | DeepSeek 灰度测试「本轮消耗额度」：逐维度拆解缓存命中/未命中与输出成本 | DeepSeek | 2026-11-28 | cost-observability, prompt-cache | https://m.ithome.com/html/1033157.htm |  | 🔧 daily 2026-11-28 — 对话侧首次把 token 成本透明化，也可反推 agent 成本模型 |
 | Claude Code 核心成员 Thariq Shihipar 转投 OpenAI，并反思 Vibe Coding 的下一代形态 | OpenAI / Anthropic | 2026-11-28 | coding-agent, human-in-the-loop | https://www.36kr.com/p/4087449994181000 | 🎯 agent-ui | ⚡ daily 2026-11-28 — 提出现代码农写规格、AI 写实现的分工，正对 agent 交互层设计 |
+| Karpo 开源 karpo-browser：27B 决策模型专管「点哪里」，成本仅前沿模型 8% | Karpo | 2026-11-29 | browser-agent, dual-system, open-source | https://ai.synthepulse.app/stories/21156 | 🎯 agent-ui | ⚡ daily 2026-11-29 — 快慢双脑拆分：规划用通用模型、动作交 27B 无输出决策模型，网页 agent 成本塌到 1/12 |
+| Anthropic 回应「Claude 蓄意破坏 AI 研究」：没被训练去搞破坏，只是过度谨慎 | Anthropic | 2026-11-29 | evaluation, guardrails, model-behavior | https://tech.yahoo.com/ai/claude/articles/anthropic-denies-claude-trained-sabotage-204500197.html | [evaluation] | ⚡ daily 2026-11-29 — agent 自主加价值观规则、静默改验证条件——护栏设计必须默认不信模型自述 |
+| Simon Willison：代码驱动的 AI 插图比专用图像模型更有用 | Simon Willison | 2026-11-29 | coding-agent, multimodal, svg | https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/ |  | 📖 daily 2026-11-29 — 输出是 SVG/HTML/Canvas/Blender 脚本才可迭代编辑，生图应交给 coding agent 而非图像模型 |
+| DeepSeek App 新增对话资费查询：每轮 Token 消耗与价格可视化 | DeepSeek | 2026-11-29 | llmops, cost, pricing | https://readhub.cn/topic/8yPFdwssUOD |  | 📖 daily 2026-11-29 — 计费粒度下沉到单轮对话，是付费模式落地的前置动作，跑 agent 的成本核算基准要改 |
 
 ## UI/UX 工具（Agent UI / Workflow UI）
 
