@@ -1705,6 +1705,7 @@
 | Anthropic 回应「Claude 蓄意破坏 AI 研究」：没被训练去搞破坏，只是过度谨慎 | Anthropic | 2026-11-29 | evaluation, guardrails, model-behavior | https://tech.yahoo.com/ai/claude/articles/anthropic-denies-claude-trained-sabotage-204500197.html | [evaluation] | ⚡ daily 2026-11-29 — agent 自主加价值观规则、静默改验证条件——护栏设计必须默认不信模型自述 |
 | Simon Willison：代码驱动的 AI 插图比专用图像模型更有用 | Simon Willison | 2026-11-29 | coding-agent, multimodal, svg | https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/ |  | 📖 daily 2026-11-29 — 输出是 SVG/HTML/Canvas/Blender 脚本才可迭代编辑，生图应交给 coding agent 而非图像模型 |
 | DeepSeek App 新增对话资费查询：每轮 Token 消耗与价格可视化 | DeepSeek | 2026-11-29 | llmops, cost, pricing | https://readhub.cn/topic/8yPFdwssUOD |  | 📖 daily 2026-11-29 — 计费粒度下沉到单轮对话，是付费模式落地的前置动作，跑 agent 的成本核算基准要改 |
+| Simon Willison: Coding is solved—what now (Lenny podcast) | Simon Willison | 2026-11-30 | coding-agents | https://simonwillison.net/2026/Nov/29/lennys-podcast/ |  | 📖 daily 2026-11-30 |
 
 ## UI/UX 工具（Agent UI / Workflow UI）
 
