@@ -1706,6 +1706,13 @@
 | Simon Willison：代码驱动的 AI 插图比专用图像模型更有用 | Simon Willison | 2026-11-29 | coding-agent, multimodal, svg | https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/ |  | 📖 daily 2026-11-29 — 输出是 SVG/HTML/Canvas/Blender 脚本才可迭代编辑，生图应交给 coding agent 而非图像模型 |
 | DeepSeek App 新增对话资费查询：每轮 Token 消耗与价格可视化 | DeepSeek | 2026-11-29 | llmops, cost, pricing | https://readhub.cn/topic/8yPFdwssUOD |  | 📖 daily 2026-11-29 — 计费粒度下沉到单轮对话，是付费模式落地的前置动作，跑 agent 的成本核算基准要改 |
 | Simon Willison: Coding is solved—what now (Lenny podcast) | Simon Willison | 2026-11-30 | coding-agents | https://simonwillison.net/2026/Nov/29/lennys-podcast/ |  | 📖 daily 2026-11-30 |
+| Granite Docling V2：IBM 开源 2B / 500M 双档文档转结构化 VLM，含 DocLang 开放格式 | IBM | 2026-12-01 | rag, document-ai, open-source | https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models |  | ⚡ daily 2026-12-01 — RAG 摄取层换血：表格/公式/版面完整性进入开源小模型（含 DocLang） |
+| DoorDash：LLM 搜索成本降 98% 且不损准确率（工程博客） | DoorDash | 2026-12-01 | rag, cost, retrieval | https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/ |  | 🔧 daily 2026-12-01 — 线上级检索降本 98% 的工程路径，可对照自家 RAG 成本结构 |
+| OpenAI：Sam Altman & Greg Brockman 联署《People must remain in control of the future》 | OpenAI | 2026-12-01 | policy, superintelligence | https://openai.com/index/people-must-remain-in-control-of-the-future/ |  | ⚡ daily 2026-12-01 — 提出对超级智能能力相对人类的「演进上限」与共同标准 |
+| FujiKit：Fujifilm X 系列相机开源协议规格 + Swift SDK + CLI | maam00 | 2026-12-01 | sdk, realtime | https://github.com/maam00/fujikit |  | 📖 daily 2026-12-01 — 端侧实时控制 SDK 范式样本，对视觉采集 agent 有参考 |
+| A Visual Guide to Agent Harnesses：拆解 Pi / OpenCode / Hermes / OpenClaw 四类 agent 外壳 | Maarten Grootendorst | 2026-12-01 | agent-ui, harness, tool-loop | https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses |  | 🔧 daily 2026-12-01 — 同一 LLM 换 harness 结果显著不同，选型有了可视化对比 |
+| LeDFTBuddy：把 LLM agent 挡在生产热路径外，用 typed read-only 工具做自愈控制面（arXiv） | Daniel T. Speckhard et al. | 2026-12-01 | observability, agent-architecture | https://arxiv.org/abs/2611.34958 |  | 📖 daily 2026-12-01 — agent 只观测+诊断、执行交回确定性管线，长任务编排的可靠模式 |
+| Simon Willison：Week Progress —— 把 Claude 订阅额度可视化成每周进度条 | Simon Willison | 2026-12-01 | quota, devtool | https://simonwillison.net/2026/Nov/30/week-progress/ |  | 📖 daily 2026-12-01 — 配额计量正在变成开发者日常 UI，agent 成本可见性成刚需 |
 
 ## UI/UX 工具（Agent UI / Workflow UI）
 
