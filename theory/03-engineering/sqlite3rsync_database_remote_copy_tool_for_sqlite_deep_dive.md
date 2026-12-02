@@ -1,6 +1,6 @@
 ---
 auto_generated: true
-generated_at: "2026-12-02T06:45:53Z"
+generated_at: "2026-12-02T08:01:14Z"
 source_url: "https://simonwillison.net/2026/Nov/26/sqlite3-rsync/"
 signal_type: "significant_update"
 ---
