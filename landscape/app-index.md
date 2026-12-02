@@ -1713,6 +1713,13 @@
 | A Visual Guide to Agent Harnesses：拆解 Pi / OpenCode / Hermes / OpenClaw 四类 agent 外壳 | Maarten Grootendorst | 2026-12-01 | agent-ui, harness, tool-loop | https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses |  | 🔧 daily 2026-12-01 — 同一 LLM 换 harness 结果显著不同，选型有了可视化对比 |
 | LeDFTBuddy：把 LLM agent 挡在生产热路径外，用 typed read-only 工具做自愈控制面（arXiv） | Daniel T. Speckhard et al. | 2026-12-01 | observability, agent-architecture | https://arxiv.org/abs/2611.34958 |  | 📖 daily 2026-12-01 — agent 只观测+诊断、执行交回确定性管线，长任务编排的可靠模式 |
 | Simon Willison：Week Progress —— 把 Claude 订阅额度可视化成每周进度条 | Simon Willison | 2026-12-01 | quota, devtool | https://simonwillison.net/2026/Nov/30/week-progress/ |  | 📖 daily 2026-12-01 — 配额计量正在变成开发者日常 UI，agent 成本可见性成刚需 |
+| OpenAI and AWS expand partnership at re:Invent: Cyber models, Codex and Managed Agents on Bedrock | openai | 2026-12-02 | bedrock, enterprise, security-agent | https://openai.com/index/openai-aws-reinvent-2026 |  | ⚡ daily 2026-12-02 — 企业级 agent 进入云市场主渠道，Codex 与托管 agent 直接进 AWS |
+| Vercel AI Gateway: BYOK teams can use their own keys for fallback | vercel | 2026-12-02 | gateway, byok, compliance | https://vercel.com/changelog/byok-teams-on-ai-gateway-can-now-use-their-own-keys-for-fallback |  | 🔧 daily 2026-12-02 — 合规团队可全程不碰平台 key，HIPAA 级 agent 部署前提补齐 |
+| Vercel Security Review now supports Deep Scans | vercel | 2026-12-02 | security, agent-review, cli | https://vercel.com/changelog/vercel-security-deep-scans | [evaluation] | 🔧 daily 2026-12-02 — 多 agent 并行分区扫全库，只分析不执行代码，成本先估后跑 |
+| Introducing DR Tulu 2: An open deep research agent trained in simulated environments | allenai | 2026-12-02 | deep-research, sim-env, open-weights | https://huggingface.co/blog/allenai/dr-tulu2 |  | 🔧 daily 2026-12-02 — 4B open agent 9/10 benchmark 超基线，模拟环境训练可自建 |
+| Ergo 1.0 (Amazon) now available on AI Gateway: 1.1T MoE agentic coding model | vercel | 2026-12-02 | gateway, model-release, coding-agent | https://vercel.com/changelog/ergo-1-0-now-available-on-ai-gateway |  | 🔧 daily 2026-12-02 — 1M 上下文 1.1T MoE 走统一网关，可直接挂进 Claude Code/Cursor |
+| ty 1.0: Astral's Rust Python type checker hits production-ready | astral-sh | 2026-12-02 | dev-tooling, python, coding-agent | https://astral.sh/blog/ty-1.0 | 🎯 agent-ui | 🔧 daily 2026-12-02 — OpenAI 默认类型检查器，24x 加速，coding agent 的反馈回路更快 |
+| Oracle opens Locus: Generative AI Multi-Agent Reasoning Orchestrator SDK | oracle | 2026-12-02 | multi-agent, orchestration, admission-gate | https://github.com/oracle/locus | 🎯 agent-ui | 📖 daily 2026-12-02 — 每个高危动作前置 admission gate，是 agent 治理少见的工程范式 |
 
 ## UI/UX 工具（Agent UI / Workflow UI）
 
