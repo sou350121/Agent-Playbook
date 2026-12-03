@@ -1720,6 +1720,13 @@
 | Ergo 1.0 (Amazon) now available on AI Gateway: 1.1T MoE agentic coding model | vercel | 2026-12-02 | gateway, model-release, coding-agent | https://vercel.com/changelog/ergo-1-0-now-available-on-ai-gateway |  | 🔧 daily 2026-12-02 — 1M 上下文 1.1T MoE 走统一网关，可直接挂进 Claude Code/Cursor |
 | ty 1.0: Astral's Rust Python type checker hits production-ready | astral-sh | 2026-12-02 | dev-tooling, python, coding-agent | https://astral.sh/blog/ty-1.0 | 🎯 agent-ui | 🔧 daily 2026-12-02 — OpenAI 默认类型检查器，24x 加速，coding agent 的反馈回路更快 |
 | Oracle opens Locus: Generative AI Multi-Agent Reasoning Orchestrator SDK | oracle | 2026-12-02 | multi-agent, orchestration, admission-gate | https://github.com/oracle/locus | 🎯 agent-ui | 📖 daily 2026-12-02 — 每个高危动作前置 admission gate，是 agent 治理少见的工程范式 |
+| MolmoWeb 2：Allen AI 开源视觉网页 agent 家族（4B/9B/27B 权重+数据+训练代码） | allenai | 2026-12-03 | agent, web-agent, rl | https://huggingface.co/blog/allenai/molmoweb2 |  | ⚡ daily 2026-12-03 — 开源 RL 配方 + 权重，Odysseys 46% 超 Claude Opus 4.6 的 44.5% |
+| OpenAI dots 全球开放：ChatGPT 内的主动式个人助理 | OpenAI | 2026-12-03 | agent, assistant, product | https://openai.com/index/bringing-dots-to-more-people-in-chatgpt |  | ⚡ daily 2026-12-03 — 从被动对话转向常驻后台的主动 agent，Plus/Pro/Business 默认开启 |
+| FrontierCS 2：删掉论文核心贡献，让 agent 在 5 小时内写得比作者更好 | BAIR | 2026-12-03 | evals, benchmark, coding-agent | http://bair.berkeley.edu/blog/2026/12/02/fcs2/ |  | 📖 daily 2026-12-03 — 48 个开放 R&D 任务的 agent benchmark，Claude Opus 5.5 通过 58% |
+| Voice Code Bench 加入 Open ASR Leaderboard | Hugging Face | 2026-12-03 | evals, asr, benchmark | https://huggingface.co/blog/voice-code-bench |  | 📖 daily 2026-12-03 — 语音识别进入代码领域评测，给语音 coding agent 提供可比较基线 |
+| SubQ Savant 1.4 上架 Vercel AI Gateway | Vercel | 2026-12-03 | gateway, model | https://vercel.com/changelog/subq-savant-1-4-now-available-on-ai-gateway |  | 📖 daily 2026-12-03 — 网关侧继续快速铺模型 SKU，长上下文与语音模型各多一个可选档 |
+| Vercel MCP 现在可直接调用 AI Gateway 模型（文/图/决策/抽取四工具） | Vercel | 2026-12-03 | mcp, gateway, tools | https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models |  | 🔧 daily 2026-12-03 — 免 API key，用 MCP 登录即跑模型，agent 可单会话串联生成+打分 |
+| Weaviate：嵌入模型原地迁移，reference z-score fusion 取代 RRF | Weaviate | 2026-12-03 | rag, embedding, retrieval | https://weaviate.io/blog/migrating-embeddings-in-place |  | 🔧 daily 2026-12-03 — 迁移期用 z-score 校准合并双模型结果，避免 RRF 掉 37% 的问题 |
 
 ## UI/UX 工具（Agent UI / Workflow UI）
 
