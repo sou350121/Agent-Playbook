@@ -1727,6 +1727,14 @@
 | SubQ Savant 1.4 上架 Vercel AI Gateway | Vercel | 2026-12-03 | gateway, model | https://vercel.com/changelog/subq-savant-1-4-now-available-on-ai-gateway |  | 📖 daily 2026-12-03 — 网关侧继续快速铺模型 SKU，长上下文与语音模型各多一个可选档 |
 | Vercel MCP 现在可直接调用 AI Gateway 模型（文/图/决策/抽取四工具） | Vercel | 2026-12-03 | mcp, gateway, tools | https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models |  | 🔧 daily 2026-12-03 — 免 API key，用 MCP 登录即跑模型，agent 可单会话串联生成+打分 |
 | Weaviate：嵌入模型原地迁移，reference z-score fusion 取代 RRF | Weaviate | 2026-12-03 | rag, embedding, retrieval | https://weaviate.io/blog/migrating-embeddings-in-place |  | 🔧 daily 2026-12-03 — 迁移期用 z-score 校准合并双模型结果，避免 RRF 掉 37% 的问题 |
+| Vercel AI SDK 7.1 | vercel | 2026-12-04 | agent-ui, harness, observability | https://vercel.com/blog/ai-sdk-7-1 | 🎯 agent-ui | ⚡ daily 2026-12-04 — 5 个新 harness 适配器+中途转向+durable agent 单 trace，长任务 agent 工程化拐点 |
+| OpenAI: How we measure alignment | openai | 2026-12-04 | evaluation, guardrail, evals | https://openai.com/index/how-we-measure-alignment | [evaluation] | ⚡ daily 2026-12-04 — 静态 eval/生产观测/agent 对抗红队三支柱，给出对齐评估的可操作框架 |
+| Molmo 3 开源 VLM：3D 理解与 grounding | allenai | 2026-12-04 | vlm, embodied, open-weights | https://huggingface.co/blog/allenai/molmo3 |  | 🔧 daily 2026-12-04 — 开放权重+数据+代码，深度/法向预测超闭源，可作 VLA 视觉骨干 |
+| Prelude 9B 开放欧洲模型 | OpenEuroLLM | 2026-12-04 | open-weights, eu-ai | https://openeurollm.eu/blog/prelude-announcement |  | 🔧 daily 2026-12-04 — 欧洲公共 AI 计划首个开源权重 9B，区域主权模型供给多一条线 |
+| AWS re:Invent：Agent 成云「超级用户」，Bedrock Gateway + AgentCore | AWS | 2026-12-04 | gateway, agent-runtime, cost-routing | https://aws.amazon.com/blogs/aws/ |  | ⚡ daily 2026-12-04 — 智能路由管控 agent 调用成本，agent 调用层开始像 CDN 一样被平台化 |
+| Vercel CDN 新增框架级 cache bypass 规则 | vercel | 2026-12-04 | cdn, cache, latency | https://vercel.com/changelog/vercel-cdn-adds-cache-bypass-rules-for-frameworks |  | 📖 daily 2026-12-04 — 按框架路径精细绕缓存，对 SSR/agent 流式页面延迟治理直接可用 |
+| MAI-Transcribe-2.5 上架 Vercel AI Gateway | vercel | 2026-12-04 | gateway, audio, transcription | https://vercel.com/changelog/mai-transcribe-2-5-now-available-on-ai-gateway |  | 📖 daily 2026-12-04 — 语音转写多供应商统一入口，agent 语音输入层少写一套适配 |
+| OpenAI × Intuit：NightFalcon 安全化复杂工作流 | openai | 2026-12-04 | enterprise, workflow, case-study | https://openai.com/business/customer-stories/intuit |  | 📖 daily 2026-12-04 — 企业级 agent 工作流的落地样本，看约束与审计如何内嵌流程 |
 
 ## UI/UX 工具（Agent UI / Workflow UI）
 
