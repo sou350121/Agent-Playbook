@@ -1743,6 +1743,10 @@
 | Datasette Lite：Datasette 全量跑在浏览器 WebAssembly + Pyodide 里 | simonw | 2026-12-05 | wasm, local-first, data-tooling | https://simonwillison.net/2026/Dec/4/datasette-lite/ |  | 📖 daily 2026-12-05 — 无需后端即可加载 CSV/SQLite 做检索，轻量数据 agent 与离线演示的零成本路径 |
 | AWS：用 Quick/Kiro 用量数据集监控组织内 agent hours 分布 | AWS | 2026-12-05 | observability, coding-agent, usage-analytics | https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/ |  | 📖 daily 2026-12-05 — agent 采用率的度量口径从 seat 数转向「agent 时数」，企业 agent LLMOps 开始有账本 |
 | OpenAI 扩大加州政务 AI 接入：合格机构 ChatGPT Enterprise 免月费 + 用量 5 折 | OpenAI | 2026-12-05 | enterprise, public-sector, procurement | https://openai.com/index/expanding-ai-access-california-government |  | 📖 daily 2026-12-05 — 加州政府采购 ChatGPT Enterprise 免月费折扣，公共部门成为 agent 迁移存量市场的增量 |
+| OpenAI × Anthropic 联合声明：未发布模型测试中发现互联网加密数学弱点，双方自建系统 PQC 迁移提前至 2027 上半年 | OpenAI / Anthropic | 2026-12-06 | security, model-release-policy, crypto | https://openai.com/index/joint-statement-recent-advances-cryptography |  | ⚡ daily 2026-12-06 — 前沿 labs 自己披露模型已能发现加密弱点，agent 供应链与合规要重排 |
+| StepFun Step 5 上架 Together 无服务器推理：1M 上下文、$1/$0.1/$2.7、894k token 单请求 $0.89 | StepFun / Together AI | 2026-12-06 | model-release, prompt-caching, long-context | https://www.together.ai/blog/step-5-api |  | 🔧 daily 2026-12-06 — agentic 旗舰升级，缓存命中实测与长上下文成本可直接代入预算 |
+| Spring AI Agent 0.8.0 发布：Java/Kotlin 类型安全 agent 图编排 + 检查点恢复 + A2A，将并入 Spring AI 3.0 | Spring / JetBrains | 2026-12-06 | agent-orchestration, java, a2a | https://spring.io/blog/2026/12/03/spring-ai-agent-announcement | 🎯 agent-ui | ⚡ daily 2026-12-06 — JVM 企业栈首次有编译期类型校验的 agent 工作流，交付面扩大 |
+| cloudflare/agents 0.35.0：AiSdkHarness 被 ThinkHarness 取代并引入 Code Mode，Pi 支持 OTel tracing | cloudflare | 2026-12-06 | agent-harness, codemode, observability | https://github.com/cloudflare/agents/releases/tag/agents%400.35.0 | 🎯 agent-ui | 🔧 daily 2026-12-06 — 单一 code tool + 每步记录 + OTel span，是 harness 收敛方向的样本 |
 
 ## UI/UX 工具（Agent UI / Workflow UI）
 
