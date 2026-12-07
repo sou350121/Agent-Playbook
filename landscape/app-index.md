@@ -1747,6 +1747,12 @@
 | StepFun Step 5 上架 Together 无服务器推理：1M 上下文、$1/$0.1/$2.7、894k token 单请求 $0.89 | StepFun / Together AI | 2026-12-06 | model-release, prompt-caching, long-context | https://www.together.ai/blog/step-5-api |  | 🔧 daily 2026-12-06 — agentic 旗舰升级，缓存命中实测与长上下文成本可直接代入预算 |
 | Spring AI Agent 0.8.0 发布：Java/Kotlin 类型安全 agent 图编排 + 检查点恢复 + A2A，将并入 Spring AI 3.0 | Spring / JetBrains | 2026-12-06 | agent-orchestration, java, a2a | https://spring.io/blog/2026/12/03/spring-ai-agent-announcement | 🎯 agent-ui | ⚡ daily 2026-12-06 — JVM 企业栈首次有编译期类型校验的 agent 工作流，交付面扩大 |
 | cloudflare/agents 0.35.0：AiSdkHarness 被 ThinkHarness 取代并引入 Code Mode，Pi 支持 OTel tracing | cloudflare | 2026-12-06 | agent-harness, codemode, observability | https://github.com/cloudflare/agents/releases/tag/agents%400.35.0 | 🎯 agent-ui | 🔧 daily 2026-12-06 — 单一 code tool + 每步记录 + OTel span，是 harness 收敛方向的样本 |
+| Datasette Apps：数据沙箱内构建 HTML+JS 自定义应用 | simonw | 2026-12-07 | datasette, sandbox, dashboard | https://simonwillison.net/2026/Dec/6/datasette-apps/ |  | 🔧 daily 2026-12-07 — 沙箱化查询权限让数据看板可按查看者隔离，agent 生成 UI 有范本 |
+| datasette-llm 0.2a0：datasette llm 子命令直连 LLM 密钥 | simonw | 2026-12-07 | datasette, llm, cli | https://simonwillison.net/2026/Dec/5/datasette-llm/ |  | 🔧 daily 2026-12-07 — Homebrew/uv 安装下不再依赖 PATH 里的 LLM CLI，少一类部署坑 |
+| DeepMind formal-papers：Gemini 4 把 2.8 万篇论文转成 Lean | Google DeepMind | 2026-12-07 | formal-verification, lean, agent-pipeline | https://readhub.cn/topic/8ydKXqyoAve |  | ⚡ daily 2026-12-07 — LLM→Lean→机器检验→agent 复核，是 AI 做科研验证的完整流水线样板 |
+| Gemini 4 Neon 两周内在 T3 Code 调用占比 1%→15% | Google / T3 Code | 2026-12-07 | model-routing, coding-agent | https://readhub.cn/topic/8ycXwuKz1Ni |  | 📖 daily 2026-12-07 — 编码 agent 默认模型开始迁移，路由与成本结构要重估 |
+| Anthropic 早期核心工程师离职：称安全红线持续后退 | Anthropic | 2026-12-07 | governance, safety | https://readhub.cn/topic/8ydeYAdx8L3 |  | 📖 daily 2026-12-07 — 供应商安全承诺的可信度直接影响企业选型与合规条款 |
+| NUS xML Lab 发布具身 AI 基准 WorldLeague（60 任务） | NUS xML Lab | 2026-12-07 | benchmark, embodied | https://readhub.cn/topic/8ycXwq6Q440 |  | 📖 daily 2026-12-07 — 同时报告交互得分与物理成功率，agent 评测从打分转向目标达成 |
 
 ## UI/UX 工具（Agent UI / Workflow UI）
 
