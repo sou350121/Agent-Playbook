@@ -1753,6 +1753,15 @@
 | Gemini 4 Neon 两周内在 T3 Code 调用占比 1%→15% | Google / T3 Code | 2026-12-07 | model-routing, coding-agent | https://readhub.cn/topic/8ycXwuKz1Ni |  | 📖 daily 2026-12-07 — 编码 agent 默认模型开始迁移，路由与成本结构要重估 |
 | Anthropic 早期核心工程师离职：称安全红线持续后退 | Anthropic | 2026-12-07 | governance, safety | https://readhub.cn/topic/8ydeYAdx8L3 |  | 📖 daily 2026-12-07 — 供应商安全承诺的可信度直接影响企业选型与合规条款 |
 | NUS xML Lab 发布具身 AI 基准 WorldLeague（60 任务） | NUS xML Lab | 2026-12-07 | benchmark, embodied | https://readhub.cn/topic/8ycXwq6Q440 |  | 📖 daily 2026-12-07 — 同时报告交互得分与物理成功率，agent 评测从打分转向目标达成 |
+| MiniMax M4 开源权重发布，配套 MFlashKV 把 KV Cache 落到 SSD | MiniMax-AI | 2026-12-08 | open-weights, sparse-attention, agentic-coding | https://github.com/MiniMax-AI/MiniMax-M4 |  | ⚡ daily 2026-12-08 — 开权重模型主打长程编码与 agentic 任务，且自带显存外溢方案 |
+| Cohere Transcribe 2 发布：开放权重 ASR，新增 450M Nano 边缘版 | Cohere | 2026-12-08 | open-weights, asr, on-device | https://cohere.com/blog/transcribe-2 |  | 🔧 daily 2026-12-08 — 开源 ASR 拿到 Open ASR 榜首，边缘端语音 agent 的输入层有了新选项 |
+| MiniMax 开源 MFlashKV（MIT/C++）：加速器直读远端 NVMe SSD 的 KVBlock | MiniMax-AI | 2026-12-08 | kv-cache, inference-infra, self-hosted | https://github.com/MiniMax-AI/MFlashKV |  | ⚡ daily 2026-12-08 — KV 容量不再被 HBM 锁死，高并发 agentic 对话的运行时上限抬高 |
+| SageMaker HyperPod EKS 进入 Studio：训练提交、部署、可观测收进一个页面 | AWS | 2026-12-08 | training, observability, mlops | https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/ |  | 📖 daily 2026-12-08 — 不必再手写 kubectl manifest，训练与故障诊断首次有统一控制台 |
+| 🎯 LLM UI Smells & How to Avoid Them：把「AI 生成界面味」做成可粘贴的审计清单 | Simon Willison / Taylor Finley | 2026-12-08 | agent-ui, design-review, prompt | https://simonwillison.net/2026/Dec/7/llm-ui-smells/ | 🎯 agent-ui | 🔧 daily 2026-12-08 — UI 生成的第一份可执行质检规则，直接丢给 agent 跑 audit pass |
+| 🎯 cohere-transcribe-ui：手机遥控 Claude Code 造出的实时转写 Web App | simonw | 2026-12-08 | agent-ui, vibe-coding, demo | https://github.com/simonw/cohere-transcribe-ui | 🎯 agent-ui | 🔧 daily 2026-12-08 — 暂停点重切 20 秒窗口伪造流式转写，是 vibe coding 交付可用 UI 的样本 |
+| Amazon Bedrock AgentCore Gateway：用一个 MCP 端点统一多后端鉴权 | AWS | 2026-12-08 | mcp, gateway, auth | https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/ |  | 🔧 daily 2026-12-08 — OAuth 3LO/2LO 与 IAM 签名收敛到一处，agent 不再自己碰凭证 |
+| Bedrock AgentCore + ElastiCache 多级缓存：文档/图像检索追问延迟降到亚毫秒 | AWS | 2026-12-08 | rag, cache, latency | https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/ | [RAG] | 🔧 daily 2026-12-08 — 把重下载/重渲染按层缓存，多轮文档问答从秒级掉到毫秒级 |
+| Evidential Graph Reasoning for LLM Factuality：证据函数融合检索三元组 | — | 2026-12-08 | rag, factuality, graph | https://arxiv.org/abs/2612.06456 | [RAG] | 📖 daily 2026-12-08 — 给检索到的三元组做置信融合，可直接嵌进 RAG 事实性校验（arXiv） |
 
 ## UI/UX 工具（Agent UI / Workflow UI）
 
