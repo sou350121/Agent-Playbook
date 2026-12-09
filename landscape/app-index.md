@@ -1762,6 +1762,13 @@
 | Amazon Bedrock AgentCore Gateway：用一个 MCP 端点统一多后端鉴权 | AWS | 2026-12-08 | mcp, gateway, auth | https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/ |  | 🔧 daily 2026-12-08 — OAuth 3LO/2LO 与 IAM 签名收敛到一处，agent 不再自己碰凭证 |
 | Bedrock AgentCore + ElastiCache 多级缓存：文档/图像检索追问延迟降到亚毫秒 | AWS | 2026-12-08 | rag, cache, latency | https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/ | [RAG] | 🔧 daily 2026-12-08 — 把重下载/重渲染按层缓存，多轮文档问答从秒级掉到毫秒级 |
 | Evidential Graph Reasoning for LLM Factuality：证据函数融合检索三元组 | — | 2026-12-08 | rag, factuality, graph | https://arxiv.org/abs/2612.06456 | [RAG] | 📖 daily 2026-12-08 — 给检索到的三元组做置信融合，可直接嵌进 RAG 事实性校验（arXiv） |
+| Meta Muse Ember 1.1：小模型 Agent 专用，Terminal-Bench 54%、长上下文不加价 | Meta | 2026-12-09 | model-release, agent, cost | https://research.meta.ai/blog/muse-ember-1-1 |  | ⚡ daily 2026-12-09 — 端到端任务拆给廉价模型执行，成本约减半，Agent 编排可直接换底座 |
+| Anthropic 修订 Usage Policy：禁止用 Claude 研发破解密码学方法 | Anthropic | 2026-12-09 | policy, guardrail, security | https://claude.com/changelog/cyber-safeguards-cryptanalysis | [evaluation] | 🔧 daily 2026-12-09 — Agent 双用途风险首次被写进条款，上线前需重读合规边界 |
+| OpenAI 协调关键漏洞响应：Codex + Daybreak 全链路追踪 NemesIIS | OpenAI | 2026-12-09 | security, codex, agentic | https://openai.com/index/vulnerability-response-with-ai | [evaluation] | 🔧 daily 2026-12-09 — 代码 Agent 进入漏洞复盘/补丁验证流程，安全评测需求被抬高 |
+| AWS Strands Box 上 AgentCore runtime：分层策略隔离 + 凭据外置 | AWS | 2026-12-09 | agent-sandbox, gateway, policy | https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/ | 🎯 agent-ui | ⚡ daily 2026-12-09 — Box+microVM+Gateway 三层隔离，工具 token 不进沙箱 |
+| SPECTER3：科研检索与专利 SOTA embedding 四尺寸开源（270M–4B） | AllenAI | 2026-12-09 | rag, embedding, retrieval | https://huggingface.co/blog/allenai/specter3 | [RAG] | 🔧 daily 2026-12-09 — 科研/专利检索专用，附 SPECTER-Bench 与训练数据 |
+| Earshot：Cohere Transcribe 2 Nano 量化到 290MB，浏览器内实时转写 | rjwittams | 2026-12-09 | on-device, wasm, speech | https://simonwillison.net/2026/Dec/8/earshot/ |  | 📖 daily 2026-12-09 — ONNX+4bit 量化后手机 Safari 可跑，端侧语音 UI 门槛再降 |
+| Perplexity 用 Codex 构建安全 AI 搜索：工程全流程交给编码 Agent | OpenAI | 2026-12-09 | coding-agent, agentic, security | https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex |  | 📖 daily 2026-12-09 — 从手机/Slack 触发 PR，端到端产线化的样本 |
 
 ## UI/UX 工具（Agent UI / Workflow UI）
 
