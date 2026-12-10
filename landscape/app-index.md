@@ -1769,6 +1769,14 @@
 | SPECTER3：科研检索与专利 SOTA embedding 四尺寸开源（270M–4B） | AllenAI | 2026-12-09 | rag, embedding, retrieval | https://huggingface.co/blog/allenai/specter3 | [RAG] | 🔧 daily 2026-12-09 — 科研/专利检索专用，附 SPECTER-Bench 与训练数据 |
 | Earshot：Cohere Transcribe 2 Nano 量化到 290MB，浏览器内实时转写 | rjwittams | 2026-12-09 | on-device, wasm, speech | https://simonwillison.net/2026/Dec/8/earshot/ |  | 📖 daily 2026-12-09 — ONNX+4bit 量化后手机 Safari 可跑，端侧语音 UI 门槛再降 |
 | Perplexity 用 Codex 构建安全 AI 搜索：工程全流程交给编码 Agent | OpenAI | 2026-12-09 | coding-agent, agentic, security | https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex |  | 📖 daily 2026-12-09 — 从手机/Slack 触发 PR，端到端产线化的样本 |
+| Amazon Bedrock AgentCore payments 支持 agentic commerce，接入 Stripe / PayPal / Amazon Pay | aws | 2026-12-10 | agentic-commerce, guardrails, payments | https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/ |  | ⚡ daily 2026-12-10 — 把买单环节做进 agent 会话，含确定性护栏与买方授权记录 |
+| Vercel CI 可作为 Deployment Check 强制门禁 | vercel | 2026-12-10 | ci, deployment-check | https://vercel.com/changelog/add-vercel-ci-as-a-deployment-check |  | 🔧 daily 2026-12-10 — E2E 不过不可晋升生产，可强推但留 Force Promote 后门 |
+| Vercel Board 支持 MCP Events：agent 订阅看板而非轮询 | vercel | 2026-12-10 | agent-ui, mcp, webhook | https://vercel.com/changelog/vercel-board-now-supports-mcp-events | 🎯 agent-ui | 🔧 daily 2026-12-10 — 事件驱动取代轮询，agent 可被团队消息唤醒并回写线程 |
+| IBM CUGA：从信号而非提示词启动的常驻 agent（GitHub Watcher 示例） | IBM | 2026-12-10 | agent-ui, events, channels | https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up | 🎯 agent-ui | 🔧 daily 2026-12-10 — 开源 agent harness 加 events/channels，可定时醒来并投递到 Discord |
+| Hugging Face 发布 recall-eval：编码 agent 记忆能力的基准数据集 | huggingface | 2026-12-10 | evaluation, memory, agents | https://huggingface.co/blog/recall-eval | [evaluation] | 🔧 daily 2026-12-10 — 676 道真实会话检索题，带零依赖 scorer 与基线工具 |
+| dbshare.town：用 AT Protocol PDS 发布 SQLite 数据库 | Alex Garcia | 2026-12-10 | sqlite, atproto, datasette | https://simonwillison.net/2026/Dec/9/dbshare-town/ |  | 📖 daily 2026-12-10 — 公共/私有库直接存个人数据服务器，可一键进 Datasette Lite |
+| Reflex-Guard：33M 参数嵌入 + 轻量分类器的低延迟 prompt 护栏 | istiaque010 | 2026-12-10 | guardrails, evaluation, latency | https://arxiv.org/abs/2612.11742 | [evaluation] | 🔧 daily 2026-12-10 — 95.9% 召回 / 6.2% 误报、69.8ms 端到端，且开源代码（arXiv） |
+| datasette 1.0a48 发布 | simonw | 2026-12-10 | datasette, release | https://simonwillison.net/2026/Dec/9/datasette/ |  | 📖 daily 2026-12-10 — 1.0 系列继续 alpha 迭代，数据发布栈往前挪一步 |
 
 ## UI/UX 工具（Agent UI / Workflow UI）
 
