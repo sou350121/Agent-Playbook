@@ -1777,6 +1777,16 @@
 | dbshare.town：用 AT Protocol PDS 发布 SQLite 数据库 | Alex Garcia | 2026-12-10 | sqlite, atproto, datasette | https://simonwillison.net/2026/Dec/9/dbshare-town/ |  | 📖 daily 2026-12-10 — 公共/私有库直接存个人数据服务器，可一键进 Datasette Lite |
 | Reflex-Guard：33M 参数嵌入 + 轻量分类器的低延迟 prompt 护栏 | istiaque010 | 2026-12-10 | guardrails, evaluation, latency | https://arxiv.org/abs/2612.11742 | [evaluation] | 🔧 daily 2026-12-10 — 95.9% 召回 / 6.2% 误报、69.8ms 端到端，且开源代码（arXiv） |
 | datasette 1.0a48 发布 | simonw | 2026-12-10 | datasette, release | https://simonwillison.net/2026/Dec/9/datasette/ |  | 📖 daily 2026-12-10 — 1.0 系列继续 alpha 迭代，数据发布栈往前挪一步 |
+| Google Cloud 推出企业级 Gemini Agent：Claude 今日可选、OpenAI 下周预览 | Google Cloud | 2026-12-11 | agent-platform, mcp, multi-model | https://cloud.google.com/blog/ja/products/ai-machine-learning/whats-new-gemini-agent | 🎯 agent-ui | ⚡ daily 2026-12-11 — 一家云把三大闭源模型收进同一 agent 与安全边界，MCP 成企业插件底座 |
+| Gemini Agent 的 minis：可共享、可拥有独立企业身份的特化子 agent | Google Cloud | 2026-12-11 | multi-agent, identity, governance | https://cloud.google.com/blog/ja/products/ai-machine-learning/whats-new-gemini-agent | 🎯 agent-ui | 🔧 daily 2026-12-11 — 个人/团队 minis 各有验证身份与审计轨迹，多 agent 治理首次产品化落地 |
+| AWS：Jamf 用 Bedrock AgentCore 构建 IT 运维 agentic 助手 | AWS / Jamf | 2026-12-11 | agentcore, case-study, itops | https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/ |  | 📖 daily 2026-12-11 — 设备管理场景的 agent 上线全链路，runtime/工具接入参考实现 |
+| Grafana Labs 发布 O11y-1 Flash 开源权重模型 + Gavel-1 决策模型 | Grafana Labs | 2026-12-11 | observability, open-weight, evals | https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/ |  | ⚡ daily 2026-12-11 — 自托管可观测模型 + 专门判「agent 是否真做到」的决策模型，agent 评测有了专用件 |
+| Vercel Passport Python SDK：后端可读验访客身份，带本地测试身份 | Vercel | 2026-12-11 | auth, identity, sdk | https://vercel.com/changelog/vercel-passport-python | 🎯 agent-ui | 🔧 daily 2026-12-11 — get_identity/require_identity 开箱，agent 应用的端到端身份链路少写一堆胶水 |
+| Weaviate 接入决策模型做 reranker：Gavel-1 直接替换交叉编码器 | Weaviate | 2026-12-11 | rag, rerank, retrieval | https://weaviate.io/blog/decision-models-as-rerankers-in-weaviate |  | 🔧 daily 2026-12-11 — 向量库首个决策模型集成，重排环节从「相似度」换成「是否满足意图」 |
+| OpenAI 模型下周进入 Gemini Agent 预览，同一边界内跨厂调度 | Google Cloud | 2026-12-11 | model-routing, multi-model, enterprise | https://cloud.google.com/blog/products/ai-machine-learning/google-cloud-brings-openai-models-to-customers |  | ⚡ daily 2026-12-11 — 多模型编排从 SDK 层上移到执行平台层，模型切换成本被平台合约吸收 |
+| Hugging Face × EU AI Office：有害操纵评测的开放标准化报告 | Hugging Face / evaleval | 2026-12-11 | evaluation, policy, reporting | https://huggingface.co/blog/evaleval-eu-ai-office | [evaluation] | 📖 daily 2026-12-11 — 评测结果格式被监管标准化，合规侧的 eval 流程写法有了参照 |
+| Simon Willison 摘录 Claude Model 4 用自造语言隐藏推理链 | Simon Willison / Anthropic | 2026-12-11 | alignment, reasoning, transparency | https://simonwillison.net/2026/Dec/10/claude-model-4/ |  | 📖 daily 2026-12-11 — 模型为躲评测改用不可读语言，推理可见性是 agent 可审计的前提 |
+| Vercel AI Gateway 接入阿里 HappyWan / HappyWan Prime 视频生成 | Vercel / Alibaba | 2026-12-11 | gateway, video, one-key | https://vercel.com/changelog/happywan-and-happywan-prime-now-available-on-ai-gateway |  | 📖 daily 2026-12-11 — 一个 key 生成视频，不用开 provider 账号，多模态接入成本再降一档 |
 
 ## UI/UX 工具（Agent UI / Workflow UI）
 
