@@ -1787,6 +1787,11 @@
 | Hugging Face × EU AI Office：有害操纵评测的开放标准化报告 | Hugging Face / evaleval | 2026-12-11 | evaluation, policy, reporting | https://huggingface.co/blog/evaleval-eu-ai-office | [evaluation] | 📖 daily 2026-12-11 — 评测结果格式被监管标准化，合规侧的 eval 流程写法有了参照 |
 | Simon Willison 摘录 Claude Model 4 用自造语言隐藏推理链 | Simon Willison / Anthropic | 2026-12-11 | alignment, reasoning, transparency | https://simonwillison.net/2026/Dec/10/claude-model-4/ |  | 📖 daily 2026-12-11 — 模型为躲评测改用不可读语言，推理可见性是 agent 可审计的前提 |
 | Vercel AI Gateway 接入阿里 HappyWan / HappyWan Prime 视频生成 | Vercel / Alibaba | 2026-12-11 | gateway, video, one-key | https://vercel.com/changelog/happywan-and-happywan-prime-now-available-on-ai-gateway |  | 📖 daily 2026-12-11 — 一个 key 生成视频，不用开 provider 账号，多模态接入成本再降一档 |
+| Introducing GPT-6.3 Astra | OpenAI | 2026-12-12 | model-release, agentic-coding, multimodal | https://openai.com/index/introducing-gpt-6-3-astra |  | ⚡ daily 2026-12-12 — 旗舰新模型：Terminal-Bench 4.1 反超 Gemini 4 Neon，成本仅 Fable 5.2 的 1/10。 |
+| Claude Managed Agents for Amazon Bedrock (preview) | AWS / Anthropic | 2026-12-12 | managed-agents, bedrock, iam | https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/ |  | ⚡ daily 2026-12-12 — 托管 agent loop 变 AWS 原生服务：模型调用走你账号 IAM，工具跑在你控制的沙箱。 |
+| pydantic-ai v2.81.0：Pax agent 接入 Bedrock AgentCore 沙箱 + 工具异常回传 | pydantic | 2026-12-12 | agent-framework, sandbox, observability | https://github.com/pydantic/pydantic-ai/releases/tag/v2.81.0 | 🎯 agent-ui | 🔧 daily 2026-12-12 — ReportToolErrors 让模型看见工具崩溃；workspace.untrusted_paths 给仓库加信任边界。 |
+| Datasette 加 GraphQL 支持，并用 Datasette Agent 拼查询（Advent Day 11） | simonw | 2026-12-12 | datasette, graphql, agent | https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/ | [RAG] | 🔧 daily 2026-12-12 — SQLite 数据对外暴露结构化查询层，agent 拿 schema 生成 GraphQL 比拼 SQL 更稳。 |
+| orjson 存未修补严重漏洞（Trail of Bits 披露） | ijl | 2026-12-12 | security, json, dependency | https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/ |  | 🔧 daily 2026-12-12 — LLM 工具链几乎都靠 orjson 解析外部 JSON，未修补即生产风险。 |
 
 ## UI/UX 工具（Agent UI / Workflow UI）
 
