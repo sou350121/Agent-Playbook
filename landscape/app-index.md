@@ -1800,6 +1800,12 @@
 | MCP SEP-3398 正式 Accepted：规范改为每年 3 月/9 月固定的半年发布周期，12 月发布推迟到 2027 年 3 月 | MCP Core Maintainers | 2026-12-12 | mcp, spec, roadmap | https://modelcontextprotocol.io/seps/3398-release-cycle-updates |  | 🔧 daily 2026-12-12 — SDK 与工具厂商现在可以按确定日期排期，别再把 12 月版本写进路线图 |
 | Datasette Advent Day 11：为 Datasette 加 GraphQL 支持，并用 Datasette Agent 组装查询 | simonw | 2026-12-12 | datasette, graphql, agent-ui | https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/ | 🎯 agent-ui | 🔧 daily 2026-12-12 — 让 agent 用 schema 自描述接口拼查询，比裸 SQL 提示更可控，也可当本地数据分析 UI |
 | How Mozilla used GPT-6 Cyber to find 146 Firefox bugs | Mozilla / OpenAI | 2026-12-12 | security, agentic-workflow | https://openai.com/business/customer-stories/mozilla-firefox-security |  | 📖 daily 2026-12-12 — 一个浏览器厂商级的大规模 agentic 漏洞审计案例，含真实误报/人工复核流程 |
+| Kimi K2.5 开源发布：原生多模态 + 自组织 Agent Swarm（最多 100 子agent） | MoonshotAI | 2026-12-13 | agent-swarm, model-release, multimodal | https://www.kimi.ai/blog/kimi-k2-5 | 🎯 agent-ui | ⚡ daily 2026-12-13 — 开源模型自带100子agent编排，含视觉编程与自动调UI（视觉调试） |
+| 三款 agent 层开源项目同日冲榜：khazix-skills / PraisonAI 全离线 / Helix Foundry 图谱 | KKKKhazix / MervinPraison / HelixDB | 2026-12-13 | agent-skills, local-first, knowledge-graph | https://quidproquo.cc/posts/daily/2026-12-13-ai-agent-github-digest-en/ |  | 📖 daily 2026-12-13 — 技能层/运行层/数据层三选一参考，PraisonAI 断网可用值得看 README |
+| FastMCP 3.0 正式稳定：provider/transform 架构 + 组件级授权 + OTel tracing | PrefectHQ | 2026-12-13 | mcp, gateway, observability | https://gofastmcp.com/docs/updates | 🎯 agent-ui | ⚡ daily 2026-12-13 — MCP 服务端从手写工具升级为可组合、可观测的可部署架构 |
+| Claude Messages API async tools + Managed Agents 自定义工具权限策略 | Anthropic | 2026-12-13 | tool-calling, authz, agents | https://platform.claude.com/docs/en/release-notes/overview |  | 🔧 daily 2026-12-13 — 长耗时工具可先回 running 让模型继续，权限改 auto/always_ask 二选一 |
+| MCP Apps SDK 2.1.0：Agent 工具与 WebMCP 双向桥接，沙箱不再强制双 iframe | modelcontextprotocol | 2026-12-13 | mcp-apps, agent-ui, sdk | https://github.com/modelcontextprotocol/ext-apps/releases | 🎯 agent-ui | 🔧 daily 2026-12-13 — MCP 内嵌 UI 与浏览器 WebMCP 互通，前端工具一份代码两处跑 |
+| LangGraph 1.3.3：弃用 v3 事件流，修复 TranscriptChannel 并发与异步 save 失败 | langchain-ai | 2026-12-13 | langgraph, streaming, framework | https://github.com/langchain-ai/langgraph/releases/tag/1.3.3 |  | 🔧 daily 2026-12-13 — 升级前需检查 v3 事件流调用点，这是 LangGraph 流式 API 换代的起点 |
 
 ## UI/UX 工具（Agent UI / Workflow UI）
 
