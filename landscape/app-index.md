@@ -1806,6 +1806,11 @@
 | Claude Messages API async tools + Managed Agents 自定义工具权限策略 | Anthropic | 2026-12-13 | tool-calling, authz, agents | https://platform.claude.com/docs/en/release-notes/overview |  | 🔧 daily 2026-12-13 — 长耗时工具可先回 running 让模型继续，权限改 auto/always_ask 二选一 |
 | MCP Apps SDK 2.1.0：Agent 工具与 WebMCP 双向桥接，沙箱不再强制双 iframe | modelcontextprotocol | 2026-12-13 | mcp-apps, agent-ui, sdk | https://github.com/modelcontextprotocol/ext-apps/releases | 🎯 agent-ui | 🔧 daily 2026-12-13 — MCP 内嵌 UI 与浏览器 WebMCP 互通，前端工具一份代码两处跑 |
 | LangGraph 1.3.3：弃用 v3 事件流，修复 TranscriptChannel 并发与异步 save 失败 | langchain-ai | 2026-12-13 | langgraph, streaming, framework | https://github.com/langchain-ai/langgraph/releases/tag/1.3.3 |  | 🔧 daily 2026-12-13 — 升级前需检查 v3 事件流调用点，这是 LangGraph 流式 API 换代的起点 |
+| AgentPool v2.33/v2.34：AG-UI 1.0 支持 + A2A/AG-UI 服务端强制 bearer token | phil65 | 2026-12-14 | agent-ui, orchestration, protocol | https://github.com/phil65/agentpool/releases/tag/v2.33.0 | 🎯 agent-ui | ⚡ daily 2026-12-14 — YAML 统一异构 agent 并以 AG-UI 暴露，v2.34 把 bearer 强制与 A2A 串上（GitHub Release） |
+| promptfoo 0.128.0：ModelAudit 0.3.0 + SARIF baseline，OpenCode/Docker npm 改为 opt-in（BREAKING） | promptfoo | 2026-12-14 | evaluation, security, ci | https://github.com/promptfoo/promptfoo/releases/tag/0.128.0 | [evaluation] | 🔧 daily 2026-12-14 — 评测结果可接 SARIF baseline 入 CI 门禁；依赖变 opt-in 需查迁移（GitHub Release） |
+| DeepSeek / Kimi / MiniMax 加入昇腾「军团」：算子、推理、训练适配与超节点合作 | Huawei / DeepSeek / Moonshot / MiniMax | 2026-12-14 | inference, ascend, ecosystem | https://m.ithome.com/html/1041108.htm |  | ⚡ daily 2026-12-14 — MiniMax M4 联合昇腾把单 token KV 容量降 4 倍，K3.1 Pro 超节点 0Day 适配 |
+| Anthropic × OpenAI 联合声明密码学进展：明确支持加速迁移后量子标准 | Anthropic | 2026-12-14 | security, policy | https://www.anthropic.com/news/joint-statement-cryptography |  | 📖 daily 2026-12-14 — 未发布模型自行发现密码学弱点，Agent 安全假设需重估（官方公告） |
+| Simon Willison：GPT-6.3 Astra 在视频与 3D 建模上「强得离谱」 | OpenAI | 2026-12-14 | multimodal, video, 3d | https://simonwillison.net/2026/Dec/13/astra-is-a-beast/ |  | 📖 daily 2026-12-14 — 真人复测：2D/3D 资产与动画可直接出自模型，Sora 已退役（一手实测） |
 
 ## UI/UX 工具（Agent UI / Workflow UI）
 
