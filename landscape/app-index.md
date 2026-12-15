@@ -1811,6 +1811,13 @@
 | DeepSeek / Kimi / MiniMax 加入昇腾「军团」：算子、推理、训练适配与超节点合作 | Huawei / DeepSeek / Moonshot / MiniMax | 2026-12-14 | inference, ascend, ecosystem | https://m.ithome.com/html/1041108.htm |  | ⚡ daily 2026-12-14 — MiniMax M4 联合昇腾把单 token KV 容量降 4 倍，K3.1 Pro 超节点 0Day 适配 |
 | Anthropic × OpenAI 联合声明密码学进展：明确支持加速迁移后量子标准 | Anthropic | 2026-12-14 | security, policy | https://www.anthropic.com/news/joint-statement-cryptography |  | 📖 daily 2026-12-14 — 未发布模型自行发现密码学弱点，Agent 安全假设需重估（官方公告） |
 | Simon Willison：GPT-6.3 Astra 在视频与 3D 建模上「强得离谱」 | OpenAI | 2026-12-14 | multimodal, video, 3d | https://simonwillison.net/2026/Dec/13/astra-is-a-beast/ |  | 📖 daily 2026-12-14 — 真人复测：2D/3D 资产与动画可直接出自模型，Sora 已退役（一手实测） |
+| OpenAI 发布 Skydive：ChatGPT 桌面端实时看着屏幕操作你的 Mac | OpenAI | 2026-12-15 | computer-use, agent-ui, chatgpt-desktop | https://openai.com/index/meet-skydive | 🎯 agent-ui | ⚡ daily 2026-12-15 — computer use 提速 >10×，语音+屏幕标注，agent 交互从聊天框变成桌面遥控器 |
+| DeepSeek V4.1-Flash-1214：Agent 与 CUA 能力全面升级，权重开源 | DeepSeek | 2026-12-15 | model-release, computer-use, open-weights | https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214 |  | 🔧 daily 2026-12-15 — Terminal-Bench 4.1 39.2→61.1，OSWorld V2.1 83.3，API 同价，适配 Codex/Claude Code/OpenCode |
+| OpenAI：为什么不会追求完全递归自我改进 | OpenAI | 2026-12-15 | safety, policy, superintelligence | https://openai.com/index/preserving-human-understanding | [evaluation] | ⚡ daily 2026-12-15 — 官方定调「人类理解力」为治理目标，模型需可解释其答案，影响未来评测标准 |
+| AWS re:Invent 2026 复盘：Bedrock Gateway 统一管住 agent 舰队的成本与权限 | AWS | 2026-12-15 | gateway, governance, agentcore | https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/ |  | ⚡ daily 2026-12-15 — 按用户挂美元预算+模型白名单，请求到顶直接拦，Bedrock Gateway/smart routing 进 gated preview |
+| Temporal Labs 开源 temporal-agent-kit：给任意 agent SDK 加持久化审批与工具策略 | Temporal | 2026-12-15 | durable-execution, tool-policy, observability | https://temporal.io/blog/december-2026-temporal-product-edition |  | 🔧 daily 2026-12-15 — 把 agent 审批/事件流做成 durable 部件，长跑 agent 不再自建状态机 |
+| Omega v1.0.1 开源：TypeScript 运行时把编排/记忆/Studio/TUI 合成一个代码库 | Future AGI | 2026-12-15 | agent-runtime, memory, orchestration | https://futureagi.com/blog/introducing-omega-open-source-framework-long-running-agents/ |  | 🔧 daily 2026-12-15 — Apache-2.0，崩溃可续跑+共享美元预算，omega_bridge 包 LangGraph/OpenAI Agents/Gemini ADK |
+| OpenHands software-agent-sdk 1.71.1：coding agent 会话反应默认开启、推理档位修好 | OpenHands | 2026-12-15 | agent-sdk, coding-agent | https://github.com/OpenHands/software-agent-sdk/releases/tag/v1.71.1 |  | 📖 daily 2026-12-15 — coding agent SDK 跟进支持桌面 computer use，反应/工具默认值趋于收敛 |
 
 ## UI/UX 工具（Agent UI / Workflow UI）
 
