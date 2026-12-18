@@ -1834,6 +1834,13 @@
 | AWS Quick × Listen Labs MCP：客户研究 agent 从目标到发现，开工前强制人工批准 | AWS / Listen Labs | 2026-12-17 | mcp, human-in-the-loop, skills | https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/ |  | 🔧 daily 2026-12-17 — 远程 MCP server + 可复用 Skill 的标准搭法，把审批点写进流程 |
 | Together AI 公开 MOPD 配方：3 个 GRPO 专家蒸成 1 个 Qwen3.8-27B 学生，$122 GPU 成本 | Together AI | 2026-12-17 | post-training, distillation, rl | https://www.together.ai/blog/multi-teacher-on-policy-distillation |  | 🔧 daily 2026-12-17 — 多域后训练不再互相拉扯；学生继承了老师的 reward hack 值得警惕 |
 | Sevii 在 Bedrock 上搭自主网络防御 agent：自定哪些动作可自动、哪些必须人工审批 | Sevii / AWS | 2026-12-17 | security, autonomy, bedrock | https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/ |  | 📖 daily 2026-12-17 — 自主修复分级的真实落地样本：按资产固定定价，权限白名单由客户定 |
+| NVIDIA Switchyard + Nemotron 3.5 Decision：给 coding agent 做「模型交接点」判定，API 开销降 44.2% | NVIDIA | 2026-12-18 | model-routing, coding-agent, cost | https://huggingface.co/blog/nvidia/nemotron-decide-handoff |  | ⚡ daily 2026-12-18 — 用判定模型决定何时切便宜模型，成本降四成 |
+| Vercel AI Gateway Audited ZDR 上线：路由与故障转移只走有独立零保留审计的供应商 | Vercel | 2026-12-18 | gateway, security, compliance | https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway |  | 🔧 daily 2026-12-18 — 把数据保留承诺变成可审计的路由约束 |
+| AI2 为 Molmo 3 给 vLLM 补上分割与无文本指向：自定义 grounding head 进推理引擎 | AllenAI | 2026-12-18 | vllm, multimodal, inference | https://huggingface.co/blog/allenai/molmo3-vllm |  | 📖 daily 2026-12-18 — 视觉指向/分割模型进推理引擎的移植实录 |
+| 火山引擎打造 Agent-Native Cloud：AgentKit 覆盖构建/运行/治理全流程，veStack 3.0 支持混合算力调度 | 火山引擎 | 2026-12-18 | agent-platform, cloud, governance | https://readhub.cn/topic/8ywfRGPPfGk |  | ⚡ daily 2026-12-18 — 云厂商把 agent 当第一类负载，补齐治理层 |
+| Vercel Workflow SDK 支持每次运行无限事件：QuickJS 运行时快照还原状态，取消 25,000 事件上限 | Vercel | 2026-12-18 | workflow, durable-execution, runtime | https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run |  | 🔧 daily 2026-12-18 — agent 长会话不再撞事件日志天花板 |
+| Hugging Face 绘制 AI 评估生态图谱：谁能拿到前沿模型、谁能拿到评估经费 | Hugging Face / EvalEval | 2026-12-18 | evaluation, policy | https://huggingface.co/blog/mapping-evaluation-ecosystem |  | 📖 daily 2026-12-18 — 第三方评估的准入与资源格局首次量化 |
+| DeepSeek 语音助手功能上线：iOS 灵动岛 / 安卓灵动胶囊接入，可切换四种音色 | DeepSeek | 2026-12-18 | voice, consumer | https://m.ithome.com/html/1043783.htm |  | 📖 daily 2026-12-18 — 消费端语音入口补齐，暂无量产 API 说明 |
 
 ## UI/UX 工具（Agent UI / Workflow UI）
 
