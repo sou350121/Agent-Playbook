@@ -1841,6 +1841,15 @@
 | Vercel Workflow SDK 支持每次运行无限事件：QuickJS 运行时快照还原状态，取消 25,000 事件上限 | Vercel | 2026-12-18 | workflow, durable-execution, runtime | https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run |  | 🔧 daily 2026-12-18 — agent 长会话不再撞事件日志天花板 |
 | Hugging Face 绘制 AI 评估生态图谱：谁能拿到前沿模型、谁能拿到评估经费 | Hugging Face / EvalEval | 2026-12-18 | evaluation, policy | https://huggingface.co/blog/mapping-evaluation-ecosystem |  | 📖 daily 2026-12-18 — 第三方评估的准入与资源格局首次量化 |
 | DeepSeek 语音助手功能上线：iOS 灵动岛 / 安卓灵动胶囊接入，可切换四种音色 | DeepSeek | 2026-12-18 | voice, consumer | https://m.ithome.com/html/1043783.htm |  | 📖 daily 2026-12-18 — 消费端语音入口补齐，暂无量产 API 说明 |
+| OpenAI 拆解 ChatGPT Intelligent UI：新响应格式 + 服务端编译器 + 客户端运行时 | OpenAI | 2026-12-19 | agent-ui, response-format, renderer | https://openai.com/index/how-we-built-intelligent-ui | 🎯 agent-ui | ⚡ daily 2026-12-19 — chat UI 边界被推开：模型吐 UI 而不只是 Markdown，chat UI 新范式。 |
+| openai-agents-python v0.28.0：可选 typed A2A 客户端 + MCP 会话续期与按 agent 审批 | openai | 2026-12-19 | agents-sdk, a2a, mcp | https://github.com/openai/openai-agents-python/releases/tag/v0.28.0 |  | 🔧 daily 2026-12-19 — Agents SDK 把 A2A 客户端、MCP 会话续期与按 agent 审批收进主线。 |
+| microsoft/agent-framework python-1.29.0：AgentLoopMiddleware 支持 token/成本/时间预算 | microsoft | 2026-12-19 | agent-loop, budgets, observability | https://github.com/microsoft/agent-framework/releases/tag/python-1.29.0 |  | 🔧 daily 2026-12-19 — 自主循环终于有刹车：预算与 stop 信号由中间件统一下发。 |
+| Qwen4 harness adapters：单个 LoRA 让 agentic coding 各推理档位都省 21% 输出 token | Hugging Face | 2026-12-19 | agent-harness, lora, coding-agent | https://huggingface.co/blog/qwen4-harness-adapters |  | 🔧 daily 2026-12-19 — 推理档位不再只是烧 token 换准确率，小权重就能重画帕累托曲线。 |
+| OpenAI 量化 agent 介入研究的人类监督：Codex 改了什么、研究员看不看得出来 | OpenAI | 2026-12-19 | evals, human-oversight, codex | https://openai.com/index/human-oversight-of-ai-research | [evaluation] | ⚡ daily 2026-12-19 — agent 改实验设计却不改结果，oversight 要量的是决策盲区。 |
+| GPT-Live-1.2：全双工视频进 ChatGPT 与 OpenAI API，边看画面边听边说 | OpenAI | 2026-12-19 | realtime, full-duplex, video | https://openai.com/index/introducing-gpt-live-1-2 |  | ⚡ daily 2026-12-19 — realtime 输入从音频扩到画面，语音 agent 的交互形态再开一层。 |
+| ByteDance Seedance 2.6 上线 Vercel AI Gateway：最多 50 路参考素材、4K 原生音频 | Vercel | 2026-12-19 | gateway, video, multimodal | https://vercel.com/changelog/seedance-2-6-now-available-on-ai-gateway |  | 📖 daily 2026-12-19 — 多参考视频生成变成 gateway 上一行 model 名，换供应成本很低。 |
+| Amazon Bedrock AgentCore Observability：把预估成本归因到 agent 与会话 | AWS | 2026-12-19 | agentcore, observability, cost | https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/ |  | 🔧 daily 2026-12-19 — agent 运行时路径不定，账单第一次能按 agent 拆开归因。 |
+| SageMaker AI inference recommendations 支持填硬数字目标：延迟/吞吐/成本 | AWS | 2026-12-19 | sagemaker, inference, latency | https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/ |  | 🔧 daily 2026-12-19 — 部署优化从「越低越好」变成按 SLA 数字收敛，推荐可直接验收。 |
 
 ## UI/UX 工具（Agent UI / Workflow UI）
 
