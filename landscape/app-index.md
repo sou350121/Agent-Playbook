@@ -1850,6 +1850,10 @@
 | ByteDance Seedance 2.6 上线 Vercel AI Gateway：最多 50 路参考素材、4K 原生音频 | Vercel | 2026-12-19 | gateway, video, multimodal | https://vercel.com/changelog/seedance-2-6-now-available-on-ai-gateway |  | 📖 daily 2026-12-19 — 多参考视频生成变成 gateway 上一行 model 名，换供应成本很低。 |
 | Amazon Bedrock AgentCore Observability：把预估成本归因到 agent 与会话 | AWS | 2026-12-19 | agentcore, observability, cost | https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/ |  | 🔧 daily 2026-12-19 — agent 运行时路径不定，账单第一次能按 agent 拆开归因。 |
 | SageMaker AI inference recommendations 支持填硬数字目标：延迟/吞吐/成本 | AWS | 2026-12-19 | sagemaker, inference, latency | https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/ |  | 🔧 daily 2026-12-19 — 部署优化从「越低越好」变成按 SLA 数字收敛，推荐可直接验收。 |
+| Google Cloud 开源 SpannerCG：代码图谱 MCP，coding agent token 最多降 50%、工具调用降 65% | Google | 2026-12-20 | mcp, code-graph, coding-agent | https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner | [RAG] | ⚡ daily 2026-12-20 — 把仓库索成 Spanner 图，agent 查图替代 grep，一次建图全团队复利。 |
+| Meta Muse Glimmer 1.5 上 Vercel AI Gateway：30B dense、1M 上下文、视频成原生输入 | Meta | 2026-12-20 | gateway, open-weight, tool-calling | https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway |  | 🔧 daily 2026-12-20 — 131K→1M 上下文，推理链更短、工具调用更少，agentic 任务直接换档。 |
+| OpenAI 首份公共利益影响报告：周活 12 亿，承认两度暂停训练并扣发 GPT-6.1 Astra | OpenAI | 2026-12-20 | governance, safety, transparency | https://cdn.openai.com/pdf/c233b87f-8936-438a-b7c9-62cabb0e02f5/openai-public-benefit-corporation-impact-report.pdf |  | ⚡ daily 2026-12-20 — 首度量化 RSI：agent 无人干预完成研发任务从 3 月 23% 升到 10 月 46%。 |
+| Anthropic 收紧 Claude 的 AI 研究防护：下一个 Opus 起屏蔽预训练研究，训练期就限制能力 | Anthropic | 2026-12-20 | safety, rsi, policy | https://www.anthropic.com/news/expanding-safeguards-ai-research | [evaluation] | ⚡ daily 2026-12-20 — 从提示词拦截转向权重侧限制：预训练研究直接 block，算力乘数被卡住。 |
 
 ## UI/UX 工具（Agent UI / Workflow UI）
 
