@@ -1854,6 +1854,8 @@
 | Meta Muse Glimmer 1.5 上 Vercel AI Gateway：30B dense、1M 上下文、视频成原生输入 | Meta | 2026-12-20 | gateway, open-weight, tool-calling | https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway |  | 🔧 daily 2026-12-20 — 131K→1M 上下文，推理链更短、工具调用更少，agentic 任务直接换档。 |
 | OpenAI 首份公共利益影响报告：周活 12 亿，承认两度暂停训练并扣发 GPT-6.1 Astra | OpenAI | 2026-12-20 | governance, safety, transparency | https://cdn.openai.com/pdf/c233b87f-8936-438a-b7c9-62cabb0e02f5/openai-public-benefit-corporation-impact-report.pdf |  | ⚡ daily 2026-12-20 — 首度量化 RSI：agent 无人干预完成研发任务从 3 月 23% 升到 10 月 46%。 |
 | Anthropic 收紧 Claude 的 AI 研究防护：下一个 Opus 起屏蔽预训练研究，训练期就限制能力 | Anthropic | 2026-12-20 | safety, rsi, policy | https://www.anthropic.com/news/expanding-safeguards-ai-research | [evaluation] | ⚡ daily 2026-12-20 — 从提示词拦截转向权重侧限制：预训练研究直接 block，算力乘数被卡住。 |
+| NousResearch hermes-agent 1.0.7 桌面版 canary：Hermes Desktop 三平台已过冒烟测试，插件目录同日扩到 memory provider | NousResearch | 2026-12-21 | agent, desktop, plugin | https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261220T064359Z-v1.0.7 | 🎯 agent-ui | 🔧 daily 2026-12-21 — 开源 agent 客户端把桌面三平台冒烟测试和插件目录一起押上 |
+| Anthropic 收紧 Claude 的 AI 研究防护：下一个 Opus 起屏蔽预训练研究，训练期就限制能力 | Anthropic | 2026-12-21 | safety, policy | https://www.readhub.cn/topic/8yyz66t6iBj |  | 📖 daily 2026-12-21 — 前沿模型开始按用途限制调用，agent 产品的能力边界随之调整 |
 
 ## UI/UX 工具（Agent UI / Workflow UI）
 
