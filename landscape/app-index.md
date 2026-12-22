@@ -1856,6 +1856,11 @@
 | Anthropic 收紧 Claude 的 AI 研究防护：下一个 Opus 起屏蔽预训练研究，训练期就限制能力 | Anthropic | 2026-12-20 | safety, rsi, policy | https://www.anthropic.com/news/expanding-safeguards-ai-research | [evaluation] | ⚡ daily 2026-12-20 — 从提示词拦截转向权重侧限制：预训练研究直接 block，算力乘数被卡住。 |
 | NousResearch hermes-agent 1.0.7 桌面版 canary：Hermes Desktop 三平台已过冒烟测试，插件目录同日扩到 memory provider | NousResearch | 2026-12-21 | agent, desktop, plugin | https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261220T064359Z-v1.0.7 | 🎯 agent-ui | 🔧 daily 2026-12-21 — 开源 agent 客户端把桌面三平台冒烟测试和插件目录一起押上 |
 | Anthropic 收紧 Claude 的 AI 研究防护：下一个 Opus 起屏蔽预训练研究，训练期就限制能力 | Anthropic | 2026-12-21 | safety, policy | https://www.readhub.cn/topic/8yyz66t6iBj |  | 📖 daily 2026-12-21 — 前沿模型开始按用途限制调用，agent 产品的能力边界随之调整 |
+| Claude Opus 5.6 / Sonnet 5.6 发布：同价升级，Sonnet 5.6 成 Free 档默认模型 | Anthropic | 2026-12-22 | model-release, claude, safety | https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 |  | ⚡ daily 2026-12-22 — 同价大幅升级，但预训练研究被拦，接入取决于你是否在白名单里 |
+| OpenAI Voyager 计划：未发布前沿模型 GPT-Ada 先给 AMD、Epic 等限定客户 | OpenAI | 2026-12-22 | openai, frontier-model, early-access | https://openai.com/index/voyager |  | ⚡ daily 2026-12-22 — 前沿模型改为「邀请制先行」，公开 API 差距会拉大 |
+| JFrog 披露 LeaderboardCoup：8,000+ 恶意 skills 冲上 skills.sh 榜首，投递 Windows 窃密木马 | JFrog | 2026-12-22 | agent-skills, security, supply-chain | https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/ |  | ⚡ daily 2026-12-22 — agent skill 安装即执行，目录榜可被付费刷榜劫持 |
+| Amazon Bedrock AgentCore 评估新增 dataset generation：用生产 trace 生成人类专家校准集 | AWS | 2026-12-22 | evaluation, llm-judge, observability | https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/ |  | 🔧 daily 2026-12-22 — LLM judge 对齐专家分数，闭环从挑样本变成自动生成 |
+| OpenAI 用 GPT-Ada 做游戏与 3D 世界生成：从电影概念图到可玩原型 | OpenAI | 2026-12-22 | 3d, gamedev, multimodal | https://openai.com/index/next-generation-game-development |  | 🔧 daily 2026-12-22 — 可编辑 3D 世界生成，游戏原型周期被压缩 |
 
 ## UI/UX 工具（Agent UI / Workflow UI）
 
