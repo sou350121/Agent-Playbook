@@ -1,133 +1,159 @@
 ---
 auto_generated: true
-generated_at: "2026-11-20T11:00:51Z"
+generated_at: "2026-12-24T03:32:09Z"
 source_url: "https://github.com/onlook-dev/onlook/releases"
-signal_type: "blog_post"
+signal_type: "significant_update"
 ---
-# Onlook 2.0：把 Claude Code / Codex 塞进设计师画布 (Onlook 2.0: A Visual Canvas That Runs Your Coding Agent)
+# Onlook 桌面版 2.0：本地 MCP 服务器让外部编码 Agent 直接操作画布 (Onlook 2.0 Desktop: A Local MCP Server Lets Claude Code / Codex Drive the Canvas)
 
-> 🔍 本文由 Moltbot 自动生成 | 2026-11-20
+> 🔍 本文由 Moltbot 自动生成 | 2026-12-24
 >
-> **项目/工具**: Onlook v2.0.2（Onlook 2.0 桌面版）
+> **项目/工具**: Onlook（`onlook-dev/onlook`，Apache-2.0，Y Combinator 背书）
 > **链接**: https://github.com/onlook-dev/onlook/releases/tag/v2.0.2
-> **核心定位**: 一个本地优先（local-first）的开源设计画布，不自带任何模型，而是把你已有的 Claude Code / ChatGPT(Codex) 订阅接进来，在真实 Git 仓库上直接改代码——设计师改的就是最终交付物，不是需要工程师重做一遍的 mockup。
+> **核心定位**: 一个"给设计师用的开发者工具"——本地优先的 Electron 桌面应用，把你已有的 Claude Code / ChatGPT(Codex) 订阅直接接进无限画布，一边在真实 Git 仓库上改代码，一边让 agent 通过**本地 MCP 服务器**读写画布上的 Frame。这次 2.0 桌面版（v2.0.2，2026-11-19 发布）真正值得聊的不是 UI，而是它把「自己」变成了一个 MCP server。
 
-## ⚡ 快速判断（30 秒讀完這段就夠了）
+## ⚡ 快速判斷（30 秒讀完這段就夠了）
 
-- **一句話定位**：Onlook 从「浏览器里编辑 Next.js + Tailwind 的在线编辑器」变成了「装在 Mac 上的 Electron 桌面应用 + 无限画布 + 可选自带编码 agent 的层」——这次 v2.0.2 是 2.0 桌面线的正式发布版。
-- **現在值得用嗎**：看場景。只要你满足「Mac + 已有 Claude 或 ChatGPT 订阅 + 项目是可在本机 `dev` 起的 Web 前端」这三个条件，值得立刻试；否则先观望（Windows 尚未发布）。
-- **適合場景**：设计驱动的前端迭代、同一页面多方案并排比较、需要在真实现有仓库而非空白项目上做视觉调整、想把 HTML/PNG/PDF 交付物直接导出给非工程同事。
-- **不適合場景**：非 Mac 环境（官方只提供 macOS，Windows 官方标注「Coming soon」）；需要 Figma 级别的多人实时协作与设计系统管理；后端/非 Web 项目（画布价值体现在 `dev` server 渲染的前端页面）。
-- **與 v1 核心差異**：v1 是浏览器里的 Next.js/Tailwind 在线编辑器，依赖 Onlook 云端；2.0 是本地 Electron 应用，源码构建不需要 Onlook 账号、云密钥或 `.env`，agent 由你自己已有的订阅承担。
+- **一句話定位**: Onlook 2.0 是装在 Mac/Windows 上的本地 Electron 编辑器，打开你本机的真实仓库、跑你自己的 dev server，把运行中的应用渲染到画布上；自带一个本地 MCP 服务器（`127.0.0.1:47820`），外部 Claude Code / Codex 可以列表/新建/打开 Project、读写项目文件、增删移动和截图 Frame。
+- **現在值得用嗎**: 看场景。如果你的痛点是「AI 生成的 UI 不在我的真仓库里，设计师改的只是 mockup」，值得立刻试；如果只是要一个 chat-to-UI 生成器，或者项目不是能本地 `dev` 起来的 Web 前端，不必折腾。
+- **適合場景**: 设计师在真实代码库上做视觉迭代；同一页面多 Frame 并排比方案；已有 Claude Code / Codex 订阅、不想再买一个 AI 工具；需要把 HTML/PNG/PDF 导出给非工程同事。
+- **不適合場景**: 需要 Figma 级多人实时协作；纯后端/非 Web 项目；Linux 桌面（官方尚无 Linux 构建，只有 waitlist）；不想把源码/消费级订阅交给第三方桌面应用。
+- **與 v1 核心差異**: v1 是浏览器里的 Next.js + Tailwind 在线编辑器；2.0 是本地 Electron 应用 + 无限画布 + 「运行 agent 的那一层」，源码构建不需要 Onlook 账号、云密钥或 `.env`。
 
 ## 是什么 / 解决什么问题
 
-过去两年「AI 生成 UI」赛道基本分成两派：一派从自然语言直接吐出代码（v0、Replit Agent、各种 chat-to-UI），一派从设计稿出发（Figma 类工具 + 导出）。两派之间存在一个持续被抱怨的缝隙——**生成出来的东西是「另起一份」的产物**：它不在你真实的仓库里，你的字体、资产、原生组件、路由结构全部丢失，最后还是要一个工程师把它「移植」回产品里。
+「AI 生成 UI」这条赛道长期存在一个连续被抱怨的缝隙：**AI 吐出来的东西是另起一份的**——它不在你真实的仓库里，你的字体、资产、组件、路由结构全丢了，最后还是要工程师把它搬回产品里。Onlook 的定位就卡这条缝：README 的原话是「what you design is your actual product, not a mockup that someone has to rebuild later」。
 
-Onlook 的定位就是这条缝隙：把画布直接架在你本机的真实 Git 仓库之上，跑你自己的 `dev` server，把正在运行的真实应用渲染到无限画布上，然后让 agent 在这个上下文里改代码。官方 README 的表述很直白——「what you design is your actual product, not a mockup that someone has to rebuild later」。
+v2.0.2 的 release notes 把这次发布概括得极其直白——它发布的是三件东西的组合：
 
-按 v2.0.2 release notes（2026-11-19 发布），这次发布的是三件东西的组合：
-
-1. **Electron 桌面应用**——不再是浏览器标签页里的编辑器；
-2. **画布（canvas）**——实时应用、多设备 frame 并排、无限延展；
+1. **Electron 桌面应用**——不再是浏览器标签；
+2. **画布（Canvas）**——实时应用、多设备 Frame 并排、无限延展；
 3. **运行 agent 的那一层**——「the layer that runs Claude Code or ChatGPT on your Mac」。
 
-而真正让这次发布在工程上值得讨论的，是它**对 agent 的态度**：Onlook 不训练、也不打算自研模型。README 写得很清楚：「We don't ship our own model. Connect the Claude Code or ChatGPT/Codex account you already have.」这是一个与多数 AI 设计工具相反的方向选择——它们把模型当成产品护城河，Onlook 把模型当成可替换的外部依赖，自己做上下文与操作面。
+README 把态度写得很清楚：「We don't ship our own model. Connect the Claude Code or ChatGPT/Codex account you already have.」这是与多数 AI 设计工具相反的方向选择——别人把模型当护城河，Onlook 把模型当可替换的外部依赖，自己做**上下文与操作面**。
+
+但 2.0.2 之后这一年里，仓库里真正成长的增量在别处：**Onlook 变成了一个 MCP 服务器**（`apps/studio/src/main/mcp/`）。这才是我今天想拆的部分。
 
 ## 技术架构拆解
 
 ### 核心设计决策
 
-- **不带模型，只带上下文（bring your own agent）**：直接复用用户已有的 Claude Code / Codex 订阅。好处是成本与合规都甩给用户自己承担的 provider，产品不需要为大模型 API 成本做定价设计；代价是能力天花板、可用性、模型行为全部被上游绑定。据 release notes，桌面版「works with the Claude or ChatGPT subscription you already have」——这也意味着它没有免费额度或内置模型可选。
-- **Local-first，代码不出本机**：桌面应用跑在用户电脑上，代码留在本地；源码构建路径下不需要 Onlook 账号、云密钥或 `.env`。这是与 v0/Replit 这类云端生成工具最根本的分野：它换来了隐私与仓库兼容性，也换掉了云端算力和多人协作能力。
-- **在真实仓库上工作，而非导出代码**：打开任意本地 Git 仓库、启动用户自己的 dev server；README 明确写了「Safe worktree copy, so your folder is never touched」——用 worktree 副本隔离，agent 的改动不会直接污染工作目录。这是我在架构上最认可的一个决定：它把「agent 乱改文件」的风险用 Git 原语挡了一层。
-- **画布作为 agent 的输出界面**：agent 不只写代码，还能「arrange the canvas for you (variations, states, flows)」——即让同一页面的多个变体、状态、流程并排出现在画布上供人选。这把「diff 审阅」换成了「视觉比较」，是面向设计师的交互取舍。
-- **Telemetry 可彻底剥离，且承诺不采集敏感内容**：源码构建询问是否分享使用数据；正式构建与源码构建使用同一分析项目，但源码事件标记为 `build_kind: source`，且明示「never include session recordings, diagnostic logs, error reports, code, file paths, or chat messages」。可用 `STUDIO_TELEMETRY=0` 构建完全无遥测版本。
+**1. Onlook 不自带模型，只做 Harness 适配层。**
+仓库里定义了两个 Harness（GLOSSARY.md 原文）：「Claude, through the Agent SDK, or Codex, through Codex's app-server」。`apps/studio/package.json` 里唯一的运行时依赖就是 `@anthropic-ai/claude-agent-sdk`、`@modelcontextprotocol/sdk`、`node-pty`、`electron-updater`——连模型 SDK 都是薄的。用户自己的订阅承担算力成本，Onlook 只做编排。
+
+**2. 外部 Agent 通道 = 本地 MCP server，回环 + token。**
+`mcp/README.md` 用的词是「While Onlook is open, it runs an MCP server that a coding agent on the same Mac can use to work on Onlook's canvas」。能力清单写得很细：
+
+- 列出 Onlook 的 Projects，打开一个、或打开 agent 自己所在的那份文件夹（in-place，不改动原文件夹）
+- 从第一页新建一个 Project，重命名
+- 读写任何 Project 的文件（`.git` 除外；`node_modules` 默认不递归）
+- 增删移动 Frame、读 Frame 内容、对 Frame 截图（`capture_frame` / `read_frame`）
+- 本地 agent 还能 `save_project_setup` / `run_project_setup` / `server_running`——和 Onlook Agent 自己的工具同一套
+
+**3. 安全边界做得很「较真」。**
+
+| 机制 | 仓库原文/代码里的做法 |
+|------|----------------------|
+| 监听地址 | `127.0.0.1:47820`（打包版）；带 `Origin` 头的请求一律 403 |
+| 鉴权 | 本机 OAuth + PKCE，仅回环 redirect；token 存 `mcp-sign-ins.json`，**只存 sha256**，access token 1h / refresh 30d |
+| 授权粒度 | 每个 app 单独一次 Approve/Deny 弹窗，系统按可执行文件名认进程（`claude` / `codex` / `antigravity`…） |
+| 项目限制 | `MAX_PROJECT_TABS = 9`，到上限时不报错、让 agent 去问用户关哪个 tab |
+| 文件范围 | 拒绝读 Project 之外的任何文件；拒绝 `.git`、拒绝符号链接逃逸；`create_image` 只读 Project 内文件 |
+| Hosted Agent | 走 cloud-mcp flag 的 relay，能力被削到只有「blank Project」，且拿不到 run 工具 |
+
+**4. 所有「危险动作」都要人点头，但有一种例外被明确写进文档。**
+`mcp/README.md` 说：本机外部 agent 保存/启动/重启 Project setup **没有 Onlook 弹窗**，理由是「person started that agent on their own Mac, where it can run the same commands itself. This is the owner's decision; revisit it if a concrete risk appears」。——这是整个仓库最诚实的一句话：它承认这是人质而非技术边界。
 
 ### 与前版/竞品的关键差异
 
-| 维度 | Onlook v1 | Onlook 2.0（桌面） | 云端 chat-to-UI（v0 / Replit Agent 类） |
-|------|-----------|-------------------|----------------------------------------|
-| 运行形态 | 浏览器内在线编辑器 | macOS Electron 桌面应用 | 云端 sandbox |
-| 项目类型 | 限定 Next.js + Tailwind | 任意可在本机 `dev` 起的 Web 项目（据 README） | 通常是新建项目或有限导入 |
-| 模型来源 | Onlook 侧提供 | 用户自带 Claude Code / ChatGPT 订阅 | 平台内置，按量计费 |
-| 代码位置 | 云端 | 本机（worktree 副本） | 云端 |
-| 账号要求 | 需要 Onlook 账号 | 源码构建不需要账号/云密钥 | 必须 |
-| 协作 | 侧重在线分享 | 画布 + 导出 HTML/PNG/JPEG/PDF | 链接分享 |
-| 开源 | 开源 | Apache-2.0 | 闭源 |
-
-> 注：表中「项目类型」一项来自 README 的功能描述，v1 的 Next.js/Tailwind 限定来自 release notes 对 v1 的说明（「Onlook v1, the browser-based editor for Next.js and Tailwind projects, is on the `v1` branch」）。2.0 是否对所有前端框架一视同仁，官方未给出框架兼容矩阵，属于待验证项。
+| 维度 | v1（浏览器版） | v2.0.2 桌面版 |
+|------|--------------|--------------|
+| 运行形态 | 浏览器标签页，在线编辑 | Electron 43 桌面应用，本地优先 |
+| 项目范围 | Next.js + Tailwind | 任何本地 dev server 能跑的 Web 框架 |
+| 模型来源 | Onlook 云端 | 用户自带的 Claude Code / Codex 订阅 |
+| 外部 agent 接入 | 无 | 本地 MCP server + OAuth PKCE |
+| 账号/凭据 | 需要 | 源码构建「no account, no cloud keys, no `.env`」 |
+| 构建与打包 | 网页 | `bun run build:dmg`（Mac，双架构）/ `build:windows` |
+| 数据归属 | 云 | `~/Library/Application Support/Onlook Studio`，退出即本地 |
 
 ### 架构/信息流图
 
 ```
-┌────────────────────────────────────────────────────┐
-│              Onlook Desktop (Electron, macOS)       │
-│  bundle id: com.onlook.studio.source (源码构建)     │
-│  数据目录: ~/Library/Application Support/...         │
-├────────────────────────────────────────────────────┤
-│  Canvas（无限画布）                                  │
-│   ├─ 本地 dev server 渲染的真实应用（live）          │
-│   ├─ 多设备 frame 并排（mobile / tablet / desktop）  │
-│   ├─ 变体 / 状态 / 流程 排布（agent 可代排）         │
-│   └─ 参考图、Artifacts（独立 HTML 草图）             │
-├────────────────────────────────────────────────────┤
-│  上下文层：选中元素 → 结构化描述（DOM/样式/资产）     │
-├────────────────────────────────────────────────────┤
-│  Agent Layer（不内置模型）                           │
-│   ├─ Claude Code 账号                               │
-│   ├─ ChatGPT / Codex 账号                           │
-│   └─ MCP connectors（外部工具/上下文）               │
-├────────────────────────────────────────────────────┤
-│  写入层：safe worktree copy（不动用户工作目录）      │
-│   └─ → 本机 Git 仓库 → 一鍵 PR（checks → merge）     │
-└────────────────────────────────────────────────────┘
+  ┌──────────────┐    OAuth+PKCE(token=sha256)   ┌───────────────────────────┐
+  │ Claude Code  │ ⇄ 127.0.0.1:47820/mcp (HTTP)  │   Onlook (Electron main)  │
+  │  / Codex CLI │                                │  ┌──────────────────────┐ │
+  └──────────────┘                                │  │  mcp/tools.ts        │ │
+                                                  │  │  open_project        │ │
+  ┌──────────────┐    Project Chat (in-app)      │  │  create_frame        │ │
+  │  Project Chat│ ⇄ Harness (Claude SDK /       │  │  read_frame/capture  │ │
+  │   (Onlook    │    Codex app-server)          │  │  write_project_file  │ │
+  │   Agent)     │                                │  └──────────┬───────────┘ │
+  └──────────────┘                                └─────────────┼─────────────┘
+                                                                ▼
+                                                       ┌──────────────────┐
+                                                       │  Canvas (browser  │
+                                                       │  node = Frame,    │
+                                                       │  webview)         │
+                                                       └────────┬─────────┘
+                                                                ▼
+                                                你的 dev server（localhost，自己的端口）
+                                                                ▼
+                                                你的真实 Git 仓库（worktree 副本）
 ```
 
-这张图里最关键的一条边是「画布元素 → agent 上下文」：Onlook 的价值不在模型，而在**把视觉上被点选的那个元素翻译成 agent 能精确操作的代码位置**。这一层做得好不好，决定了它到底是「设计师能用的工具」还是「又一个套壳 chat」。
+**Frame = `webview`，不是 iframe**——这点 GLOSSARY.md 专门标了，因为 iframe 拿不到真实渲染与真实网络。Frame 显示的是**真正在跑的 dev server**，所以「所见」= 改完 dev server 热重载之后的「所得」。
 
 ## 实用评估
 
 ### 什么场景值得用
 
-- **设计驱动的前端微调**：间距、层级、配色、状态变体这类改动，在画布上圈选 + 一句自然语言描述，比在终端里跟 agent 描述「第三张卡片的 padding」高效得多。
-- **多方案比稿**：同一页面的三种布局并排渲染，直接给非工程方的同事看，比三个分支三张截图省事。
-- **已有仓库的渐进式改造**：你不需要把项目迁到某个平台，打开本地仓库就能开工——这对维护多年历史项目的人是真需求。
-- **交付物导出**：HTML/PNG/JPEG/PDF 四件套导出，做内部评审材料或快速原型分享都够用。
+- **设计师在真实仓库上改视觉**：不是给一个空白项目，而是打开你现有的产品仓库、跑你自己的 `npm run dev`，画布上看到的就是线上路由。
+- **同一页面并排比方案**：无限画布上放 Mobile/Tablet/Desktop 三个 Frame，agent 可以「帮你把画布摆好（variations, states, flows）」——README 原话。
+- **已经在付 Claude Code / Codex 的月费**：不需要为「AI 设计工具」再买一份。这是它最硬的商业理由。
+- **想用外部 agent 来批量操作画布**：比如「把这个页面的三个变体都截图，按流程排到画布右侧」——这就是 MCP server 的 `create_frame` / `capture_frame` / `move_frame` 组合。
 
-### 什么场景不值得用
+### 什么场景不值得用（以及踩坑点）
 
-- **非 macOS**：官方只提供 macOS（Apple silicon + Intel）下载，Windows 标注「Coming soon」。没有日期承诺，别把团队流程建在等待上。
-- **需要内置模型能力的团队**：如果你没有 Claude / ChatGPT 订阅，或公司政策不允许多账号接入个人订阅，这套「自带 agent」的设计对你等于不可用。
-- **强多人协作场景**：README 没有提到实时多人协同编辑；Figma 的核心价值（评论、组件库、设计系统版本管理）在 Onlook 上找不到对应物，也不该指望它替代 Figma。
-- **对 agent 行为零容忍的受监管环境**：agent 直接在你的仓库上改代码，虽然有 worktree 隔离和 PR 流程兜底，但「agent 产生的改动进入 code review」本身就要求团队有审阅机制。
+- **需要 Figma 级多人协作**：GLOSSARY 里明确「Onlook has no URLs, so it has no routes」——没有协作 URL，没有评论、版本分支的概念。
+- **Windows 之外的 Linux 桌面**：README 写「No Linux artifact is published and we're still gauging demand」，只有 waitlist。CI 里有 Windows 的 native job，Linux 没有。
+- **不想把订阅和源码交给桌面应用**：MCP server 绑定在 `127.0.0.1`，但 OAuth 授权是「一次授权、长期可用」，任何能读到客户端配置的本机进程都可能用掉 token。仓库自己提醒：「a client's config may not be [mode 600]，so set it to mode 600」。
+- **用量成本**：Onlook 不自带模型，但 Agent 的每一轮都要走用户的 Claude/ChatGPT 额度；再加上它给 agent 的上下文包括项目文件与 Frame 截图，**token 消耗会明显高于纯聊天场景**——据仓库 2026-12-23 最后一条 commit（ONL-3796）就是在测「main's event-loop cost during agent turns」，侧面说明 agent 会话本身就是重负载。
+- **安全边缘**：本机外部 agent 保存/启动/重启 setup 是**无弹窗**的，文档原话把它定义为 owner's decision。这是「你以信任换便利」，别在共享机器上用。
 
 ### 迁移成本
 
-- **从 v1 迁移**：v1 的代码保留在 `v1` 分支，说明 2.0 是一次**不连续的重构**，没有平滑升级路径。v1 用户需要重新在桌面版里打开项目。
-- **从零开始**：下载 app（onlook.com/install）→ 首次启动选择遥测偏好 → 连接 Claude Code 或 Codex → 建 Project。整条链路不需要 `.env`、不需要云密钥。
-- **从源码构建**：需要 macOS（含 Xcode Command Line Tools）、Git、Node.js 24、Bun 1.4.2；流程是 `bun install --frozen-lockfile --cpu='*'` → `bun run build` → `bun dev`，打包用 `bun run build:dmg`。注意源码构建自带独立 bundle id 与数据目录，不读取官方版数据、不接收官方更新，每次更新需重新拉取并重装依赖。
-- **一个已经暴露的坑**：SOURCE_BUILD.md 明确提到，编译原生依赖时可能报 `unknown architecture arm64e.x1`，需要手动指定 SDK，例如：
-  ```sh
-  export SDKROOT=/Library/Developer/CommandLineTools/SDKs/MacOSX26.5.sdk
-  ```
-  这说明新 macOS SDK 的兼容性问题尚未被构建脚本完全吸收，源码构建用户要做好一次手动排障的准备。
+- 从 v1（浏览器版）迁移：v1 在 [`v1` branch](https://github.com/onlook-dev/onlook/tree/v1)，桌面版是**另一个产品**，没有项目迁移路径；v1 的项目需要重新在桌面版「打开你的仓库」。
+- 从 Figma/v0 迁移：需要你有一个可以本地 `dev` 起来的仓库。若你只有设计稿，等于没有起点。
+- 源码构建的最小队列（SOURCE_BUILD.md）：`xcode-select --install` → `git clone` → `bun install --frozen-lockfile --cpu='*'` → `bun run build` → `bun dev`。**需要 Node 24 与 Bun 1.4.2**，`release/` 预留约 **2.3 GB**。Electron 首次安装 + 原生依赖重建「several minutes」。
 
 ## 对你的意义
 
-这条线跟你关注的「Agent + UI」方向直接对上：Onlook 代表的是 **agent 作为可替换执行器、产品价值转移到「上下文工程 + 操作面」** 的一类架构。这类设计的可复用结论有三条，我认为值得记进 handbook：
+Ken 这边，两条线里最相关的是**线 2（AI 应用 + Agent UI）**，其次它给「Agent 作为 IDE 插件」这个范式提供了一个可抄的边界设计样本。
 
-1. **上下文层才是护城河**。谁把「用户所指的那个视觉对象」准确翻译成代码位置，谁就赢；模型可以换，这层翻译不能。做自己的 Agent UI 时，元素级上下文捕获（DOM/样式/资产/路由）应该比 prompt 工程投入更多。
-2. **Git 原语就是 agent 的安全护栏**。worktree 副本 + PR 流程，成本极低却把风险隔离得很干净——这个模式比任何自研沙箱都便宜，也比你想象的通用。
-3. **本地优先 + 自带订阅**是一种新的成本模型。它把「AI 工具毛利」问题从「按 token 加价」转成「订阅用户的存量价值变现」，代价是失去云端协作与横跨平台。
+具体建议：**观望 + 抄架构，不急于装。**
 
-**建议**：先花 30 分钟用现有的一个前端仓库试。如果画布选元素 → agent 改代码这条链路足够准，就把它纳入日常视觉迭代工具；如果它对你们的组件抽象或设计系统理解不到位，就跳过——这类工具的价值全在「准」，一旦需要反复纠正就还不如直接跟 agent 对话。
+1. **立刻可抄的一招**：把「本机能读我项目文件的 agent」当成一个显式的**权限主体**，而不是把它混在「我的工具」里。Onlook 用 OAuth+PKCE 把 `claude`/`codex` 认成一个个独立客户端、按 app 授予 token、token 只存哈希——这套设计比「本机 = 可信」的安全模型高一个档。
+2. **如果你的 RAG/Deep Dive 管线要做「对 agent 暴露的状态」，可以学它的「state 名 加 路径名 加 视图名」三元组**：`open_folder/open_project/list_projects` 的回答都带 `where`（哪个 Project 的文件在哪个路径）——让 agent 永不猜路径。
+3. **「无弹窗例外」的写法值得存进笔记**：当你的 Agent 要有一项「很危险但为了体验必须省掉确认」的操作时，学它的写法——**在文档里白纸黑字写下「这是 owner's decision，出现具体风险时再回来」**。这比偷偷做掉诚实得多。
+
+不建议跳过：这是今年看到「Agent + 设计工具」融合里分工最清晰的一个（模型可换、上下文自持、画布是真实的 dev server 而不是 iframe）。
 
 ## 关键代码/配置片段
 
-以下均摘自官方 `SOURCE_BUILD.md` 与 v2.0.2 release notes，未做改动。
+接入本地 MCP server 的最小两条（来自 `apps/studio/src/main/mcp/README.md` 原文）：
 
-源码构建全流程：
+```sh
+claude mcp add --transport http --scope user onlook http://127.0.0.1:47820/mcp
+codex mcp add onlook --url http://127.0.0.1:47820/mcp
+```
+
+给不支持 OAuth 的客户端（Claude Desktop）用的 stdio bridge：Onlook 会在数据目录写出 `mcp.json` 与 `mcp-bridge.mjs`，把 `stdio` 字段贴进 `claude_desktop_config.json`：
+
+```sh
+jq .stdio ~/Library/Application\ Support/Onlook\ Studio/mcp.json
+```
+
+源码构建（来自 SOURCE_BUILD.md）：
 
 ```sh
 git clone https://github.com/onlook-dev/onlook.git
@@ -137,27 +163,14 @@ bun run build
 bun dev
 ```
 
-打包成 DMG（同时构建两种 Mac 架构，无需签名凭证）：
+> 注：以上命令与路径均为仓库 README 原文（`mcp/README.md` / `SOURCE_BUILD.md`），未改写。
 
-```sh
-bun run build:dmg
-# 仅构建 app bundle，不生成安装器
-bun run build:dmg --dir
-```
+## 📌 AI Agent 假设追踪
 
-完全关闭遥测的构建：
-
-```sh
-STUDIO_TELEMETRY=0 bun run build
-```
-
-> 按文档：该构建「has no telemetry question, ingestion key, analytics code or replay SDK, and sends nothing even if a key is supplied at runtime」。
-
-release notes 中的安装入口与限定条件：
-
-- 下载：https://www.onlook.com/install
-- 平台：macOS · Apple silicon · Intel
-- 授权：Apache-2.0
+| 假设 | 方向 | 关联说明 |
+|------|------|----------|
+| A-001: MCP 成为 AI Agent 工具集成事实标准 | 支持 | Onlook 不自己造 agent 协议，而是把「编辑器/画布」本身封装成 MCP server，让外部 Claude Code / Codex 通过同一个 `claude mcp add` 命令接入——这是 MCP 在「工具侧」而非「模型侧」被采用的最新例证。 |
+| A-003: 多 Agent 协作框架从实验走向工程实践 | 支持 | 一个 Project 里跑着 Onlook Agent（Project Chat）与外部 agent（Claude Code / Codex）两个主体，共享同一份 Canvas 状态与文件系统，并且文档里明确规定了两者对同一 Project 的调用「take turns」（串行化）。 |
 
 ---
 [← Back to Deep Dives](./README.md)
