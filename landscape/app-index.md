@@ -1870,6 +1870,11 @@
 | Vercel AI Gateway 上线 batch processing beta：零中转存储，直连各家 batch API | Vercel | 2026-12-23 | gateway, batch, cost | https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway |  | 🔧 daily 2026-12-23 — 一套 AI SDK 管线吃折扣价；但 batch 拿不到 ZDR/Audited ZDR |
 | Nice One 把关键词搜索换成 Bedrock 语义搜索：阿拉伯语意图检索 + OpenSearch | Nice One / AWS | 2026-12-23 | rag, semantic-search, multilingual | https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/ | [RAG] | 📖 daily 2026-12-23 — 2 万商品、日活百万的中东电商，多语种检索落地细节可复用 |
 | ChatGPT for Financial Services 升级：GPT-6.3 Astra + 新增 LSEG / Grata 数据源 | OpenAI | 2026-12-23 | vertical, finance, search | https://openai.com/index/chatgpt-financial-services-updates |  | 📖 daily 2026-12-23 — 行业版配专属工具训练与数据授权，是垂类 agent 的现成模板 |
+| 智谱开源 GLM-5.4 权重：754B Loop Transformer 上 HuggingFace，MaaS 商用审查门槛从 100 亿降到 10 亿美元 | Z.ai (智谱) | 2026-12-24 | model-release, open-weights, loop-transformer | https://huggingface.co/zai-org/GLM-5.4 |  | ⚡ daily 2026-12-24 — 首个 Loop 架构旗舰开源，754B 权重可直接自部署，许可证门槛腰斩 |
+| pymilvus 3.0.6 被投毒：CI bot 绕过 PR 直推 master 触发自家发布流水线，3.0.7 为安全升级 | Milvus / JFrog | 2026-12-24 | security, supply-chain, rag | https://research.jfrog.com/post/pymilvus-pypi-compromise/ | [RAG] | 🔧 daily 2026-12-24 — import 即窃取云与 coding agent 凭据，RAG 栈必须锁 3.0.7 |
+| Vercel Drives 不再需要起 Sandbox：@vercel/drives 新增 drive.fs，REST/CLI/Python SDK 直接读写 | Vercel | 2026-12-24 | agent-sandbox, file-system, sdk | https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox |  | 🔧 daily 2026-12-24 — agent 运行前后读写文件不必再烧 sandbox 时长，状态交接更便宜 |
+| Cloudflare Agents SDK agents@0.38.1：execute_tool span 改标 MCP 语义，gen_ai.tool.type 从 function 变 extension | Cloudflare | 2026-12-24 | observability, tracing, mcp | https://github.com/cloudflare/agents/releases/tag/agents%400.38.1 |  | 🔧 daily 2026-12-24 — MCP 工具调用终于可观测，但 tool.type 改名会打断现有看板 |
+| Meta Muse Network：两个用户各自的 Muse 经加密通道直连，跨账号比对日历、传话、协同计划 | Meta | 2026-12-24 | a2a, agent-to-agent, consumer-agent | https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/ |  | ⚡ daily 2026-12-24 — 消费者侧 agent-to-agent 首个量产形态，含实时可查看的会话记录 |
 
 ## UI/UX 工具（Agent UI / Workflow UI）
 
