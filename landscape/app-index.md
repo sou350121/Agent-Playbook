@@ -1875,6 +1875,10 @@
 | Vercel Drives 不再需要起 Sandbox：@vercel/drives 新增 drive.fs，REST/CLI/Python SDK 直接读写 | Vercel | 2026-12-24 | agent-sandbox, file-system, sdk | https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox |  | 🔧 daily 2026-12-24 — agent 运行前后读写文件不必再烧 sandbox 时长，状态交接更便宜 |
 | Cloudflare Agents SDK agents@0.38.1：execute_tool span 改标 MCP 语义，gen_ai.tool.type 从 function 变 extension | Cloudflare | 2026-12-24 | observability, tracing, mcp | https://github.com/cloudflare/agents/releases/tag/agents%400.38.1 |  | 🔧 daily 2026-12-24 — MCP 工具调用终于可观测，但 tool.type 改名会打断现有看板 |
 | Meta Muse Network：两个用户各自的 Muse 经加密通道直连，跨账号比对日历、传话、协同计划 | Meta | 2026-12-24 | a2a, agent-to-agent, consumer-agent | https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/ |  | ⚡ daily 2026-12-24 — 消费者侧 agent-to-agent 首个量产形态，含实时可查看的会话记录 |
+| Amazon Bedrock AgentCore 第三方 guardrails 正式 GA：五家安全厂商检测结果直接进 AgentCore policy | AWS | 2026-12-25 | guardrails, agent-policy, gateway | https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/ | [evaluation] | ⚡ daily 2026-12-25 — 把已有安全厂商接进 gateway 统一放行/拒绝，agent 护栏不再各写各的 |
+| Vercel Labs 开源 vgpu：给 agent 用的 WebGPU 库，无 GPU 的沙箱里也能渲染 shader 并自检像素 | Vercel Labs | 2026-12-25 | agent-tooling, webgpu, verification | https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents |  | 🔧 daily 2026-12-25 — 让 coding agent 自己看渲染结果修 shader，视觉产出第一次可自动验收 |
+| claude-agent-acp v0.120.0：客户端可中止 monitor 任务，会话协议补上监控生命周期 | agentclientprotocol | 2026-12-25 | acp, agent-protocol | https://github.com/agentclientprotocol/claude-agent-acp/releases/tag/v0.120.0 |  | 📖 daily 2026-12-25 — ACP 补齐长时监控任务的控制面，多客户端接入 agent 会话更可治理 |
+| NousResearch hermes-agent v1.1.1：修 Hermes Mobile 对 v1.1.0 gateway 的登录，并汇总 45 个 PR | NousResearch | 2026-12-25 | agent-harness, desktop | https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1 |  | 📖 daily 2026-12-25 — 开源 agent harness 进入补丁节奏，桌面/移动多端共用同一 gateway |
 
 ## UI/UX 工具（Agent UI / Workflow UI）
 
