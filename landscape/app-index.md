@@ -1879,6 +1879,13 @@
 | Vercel Labs 开源 vgpu：给 agent 用的 WebGPU 库，无 GPU 的沙箱里也能渲染 shader 并自检像素 | Vercel Labs | 2026-12-25 | agent-tooling, webgpu, verification | https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents |  | 🔧 daily 2026-12-25 — 让 coding agent 自己看渲染结果修 shader，视觉产出第一次可自动验收 |
 | claude-agent-acp v0.120.0：客户端可中止 monitor 任务，会话协议补上监控生命周期 | agentclientprotocol | 2026-12-25 | acp, agent-protocol | https://github.com/agentclientprotocol/claude-agent-acp/releases/tag/v0.120.0 |  | 📖 daily 2026-12-25 — ACP 补齐长时监控任务的控制面，多客户端接入 agent 会话更可治理 |
 | NousResearch hermes-agent v1.1.1：修 Hermes Mobile 对 v1.1.0 gateway 的登录，并汇总 45 个 PR | NousResearch | 2026-12-25 | agent-harness, desktop | https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1 |  | 📖 daily 2026-12-25 — 开源 agent harness 进入补丁节奏，桌面/移动多端共用同一 gateway |
+| Vercel AI Gateway 上架 Kimi K3.2 Flash：1M 上下文、比 K3.1 Pro 便宜 85%+ | Vercel | 2026-12-26 | gateway, model-routing, cost | https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway |  | 🔧 daily 2026-12-26 — 统一 API 一键接入，含自动 fallback 与费用追踪 |
+| OpenAI Agents SDK Python 0.30.0：initial guardrail 输入格式可配置，修好 resumed handoff | openai | 2026-12-26 | agent-harness, guardrails, durable-execution | https://github.com/openai/openai-agents-python/releases/tag/v0.30.0 |  | 🔧 daily 2026-12-26 — 长任务恢复与入口护栏可控，直接关系生产稳定性 |
+| vercel/eve eve@1.28.0：MCP 发现 SEP-2640 skills、OpenTelemetry 内置导出、沙箱网络 proxy 规则 | vercel | 2026-12-26 | agent-runtime, mcp, observability, sandbox | https://github.com/vercel/eve/releases/tag/eve%401.28.0 |  | 🔧 daily 2026-12-26 — 开源 agent 运行时补齐技能发现、OTel 与网络策略 |
+| PraisonAI v4.10.0：工具不重复执行、整轮硬超时、预算熔断（默认 $1.00） | MervinPraison | 2026-12-26 | agent-framework, cost-control, reliability | https://github.com/MervinPraison/PraisonAI/releases/tag/v4.10.0 |  | 🔧 daily 2026-12-26 — 把成本上限与超时做成框架默认，减少失控运行 |
+| PeerEval：用「同行评审」给 LLM 排名的开放工具包与榜单（PRD Peer Rank） | — | 2026-12-26 | evaluation, benchmark, leaderboard | https://arxiv.org/abs/2612.39779 | [evaluation] | 📖 daily 2026-12-26 — 按评审者自身受评质量加权，削弱单一裁判偏好（arXiv） |
+| HandyMem：写入路径零 LLM 调用的端侧对话记忆（Android / iPhone / Pi 5 全跑通） | — | 2026-12-26 | agent-memory, on-device, retrieval | https://arxiv.org/abs/2612.39825 | [RAG] | 📖 daily 2026-12-26 — 规则+交叉编码器替代 LLM 写记忆，手机端内存与电省下（arXiv） |
+| 36氪：大厂集体关停 Agent——AI 智能体进入淘汰赛 | — | 2026-12-26 | market, agent-product | https://www.36kr.com/p/4126520917091072 |  | 📖 daily 2026-12-26 — 消费级 agent 产品退潮信号，与周末供给荒同期 |
 
 ## UI/UX 工具（Agent UI / Workflow UI）
 
