@@ -1886,6 +1886,8 @@
 | PeerEval：用「同行评审」给 LLM 排名的开放工具包与榜单（PRD Peer Rank） | — | 2026-12-26 | evaluation, benchmark, leaderboard | https://arxiv.org/abs/2612.39779 | [evaluation] | 📖 daily 2026-12-26 — 按评审者自身受评质量加权，削弱单一裁判偏好（arXiv） |
 | HandyMem：写入路径零 LLM 调用的端侧对话记忆（Android / iPhone / Pi 5 全跑通） | — | 2026-12-26 | agent-memory, on-device, retrieval | https://arxiv.org/abs/2612.39825 | [RAG] | 📖 daily 2026-12-26 — 规则+交叉编码器替代 LLM 写记忆，手机端内存与电省下（arXiv） |
 | 36氪：大厂集体关停 Agent——AI 智能体进入淘汰赛 | — | 2026-12-26 | market, agent-product | https://www.36kr.com/p/4126520917091072 |  | 📖 daily 2026-12-26 — 消费级 agent 产品退潮信号，与周末供给荒同期 |
+| Theo 开源 t3os：专为 AI Agent 打造的无头 Ubuntu 26.04 | pingdotgg (Theo) | 2026-12-27 | agent-os, sandbox, coding-agent | https://github.com/pingdotgg/t3os | 🎯 agent-ui | ⚡ daily 2026-12-27 — agent 独占机器：免密 sudo、按需虚拟屏，作者称机器级报错降约 70% |
+| Sholto Douglas（Anthropic）承认 Opus 5.6 过度守规矩正在拖垮内部生产力 | Anthropic | 2026-12-27 | guardrails, evaluation, agent-behavior | https://simonwillison.net/2026/Dec/26/sholto-douglas/ | [evaluation] | ⚡ daily 2026-12-27 — guardrail 过敏反噬产出：要定期清规则、查是否过度合规 |
 
 ## UI/UX 工具（Agent UI / Workflow UI）
 
