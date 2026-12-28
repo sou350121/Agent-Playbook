@@ -1888,6 +1888,13 @@
 | 36氪：大厂集体关停 Agent——AI 智能体进入淘汰赛 | — | 2026-12-26 | market, agent-product | https://www.36kr.com/p/4126520917091072 |  | 📖 daily 2026-12-26 — 消费级 agent 产品退潮信号，与周末供给荒同期 |
 | Theo 开源 t3os：专为 AI Agent 打造的无头 Ubuntu 26.04 | pingdotgg (Theo) | 2026-12-27 | agent-os, sandbox, coding-agent | https://github.com/pingdotgg/t3os | 🎯 agent-ui | ⚡ daily 2026-12-27 — agent 独占机器：免密 sudo、按需虚拟屏，作者称机器级报错降约 70% |
 | Sholto Douglas（Anthropic）承认 Opus 5.6 过度守规矩正在拖垮内部生产力 | Anthropic | 2026-12-27 | guardrails, evaluation, agent-behavior | https://simonwillison.net/2026/Dec/26/sholto-douglas/ | [evaluation] | ⚡ daily 2026-12-27 — guardrail 过敏反噬产出：要定期清规则、查是否过度合规 |
+| OpenBot v0.96.9：本地优先多 agent 桌面工作台，把 Codex/Claude Code/Gemini/Grok 放进同一 workspace | openbot-hub | 2026-12-28 | agent-ui, multi-agent, local-first | https://github.com/openbot-hub/openbot/releases/tag/v0.96.9 | 🎯 agent-ui | ⚡ daily 2026-12-28 — 4 家编码 agent 同屏协作，同日连发三版（v0.96.7-9），19.8k 星 |
+| Kohaku-Lab/Karyo 开源 agent 循环内核：Python/TS/Rust/C 多语言，调度与并发由你定义 | Kohaku-Lab | 2026-12-28 | agent-loop, sdk, multi-language | https://github.com/Kohaku-Lab/Karyo/releases/tag/v0.2.0 | 🎯 agent-ui | 🔧 daily 2026-12-28 — 只做顺序保证的 agent loop 库，0.2.0 补齐 TS/Rust 并兼容 0.1 会话 |
+| desplega-ai/agent-swarm v2.25.0：每个 worker 容器启动即发独立 token，密钥按后缀名脱敏 | desplega-ai | 2026-12-28 | agent-swarm, security, infra | https://github.com/desplega-ai/agent-swarm/releases/tag/v2.25.0 |  | 📖 daily 2026-12-28 — 多 agent 编排的运行期密钥隔离开始补课，1.3k 星 |
+| DeepMind 给 Gemini（Carbon/Neon）上密码学专用防护，同步收紧生成式 AI 禁用政策 | Google DeepMind | 2026-12-28 | guardrail, safety, policy | https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/ | [evaluation] | ⚡ daily 2026-12-28 — 护栏从「拒答攻击」变「按密码学领域整类限制」，会误伤安全研究请求 |
+| Termexo v0.31.0-beta.2：MIT 本地优先 AI 编程终端新增跨项目工作中心与 Issue 交付 | Termexo | 2026-12-28 | coding-agent, desktop, workflow | https://www.oschina.net/news/504567 | 🎯 agent-ui | 🔧 daily 2026-12-28 — Ctrl+Shift+K 汇总所有项目等待输入/待审批/失败事项，回跳保留分屏 |
+| Armin Ronacher《Endings and Beginnings》：agentic engineering 年终复盘，瓶颈已从人转向「系统验证太慢」 | Armin Ronacher | 2026-12-28 | agentic-engineering, opinion, dev-tooling | https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/ |  | ⚡ daily 2026-12-28 — 他认定语言与工具将先为 agent 设计而非人，文档被压成 agent 可读 |
+| Simon Willison：深度用 coding agent 后对技术债的容忍度「一路下跌」 | Simon Willison | 2026-12-28 | coding-agent, tech-debt, opinion | https://simonwillison.net/2026/Dec/27/hn-51072289/ |  | 📖 daily 2026-12-28 — 重构从「排期」变成 side quest 提示词，技术债的权衡前提被改写 |
 
 ## UI/UX 工具（Agent UI / Workflow UI）
 
