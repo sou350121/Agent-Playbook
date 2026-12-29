@@ -1895,6 +1895,11 @@
 | Termexo v0.31.0-beta.2：MIT 本地优先 AI 编程终端新增跨项目工作中心与 Issue 交付 | Termexo | 2026-12-28 | coding-agent, desktop, workflow | https://www.oschina.net/news/504567 | 🎯 agent-ui | 🔧 daily 2026-12-28 — Ctrl+Shift+K 汇总所有项目等待输入/待审批/失败事项，回跳保留分屏 |
 | Armin Ronacher《Endings and Beginnings》：agentic engineering 年终复盘，瓶颈已从人转向「系统验证太慢」 | Armin Ronacher | 2026-12-28 | agentic-engineering, opinion, dev-tooling | https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/ |  | ⚡ daily 2026-12-28 — 他认定语言与工具将先为 agent 设计而非人，文档被压成 agent 可读 |
 | Simon Willison：深度用 coding agent 后对技术债的容忍度「一路下跌」 | Simon Willison | 2026-12-28 | coding-agent, tech-debt, opinion | https://simonwillison.net/2026/Dec/27/hn-51072289/ |  | 📖 daily 2026-12-28 — 重构从「排期」变成 side quest 提示词，技术债的权衡前提被改写 |
+| Amazon Bedrock Managed Agents for OpenAI（preview）：在 Bedrock 上托管运行 OpenAI Codex agent loop | aws | 2026-12-29 | agent-runtime, stateful-agents, bedrock | https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/ |  | ⚡ daily 2026-12-29 — 托管 agent loop + 会话态留 Bedrock，工具执行留在自有算力与身份体系内。 |
+| OpenAI Codex Cloud 新增 iPhone/iPad 应用实时预览：无需 Mac 和 Xcode | openai | 2026-12-29 | codex, agent-ui, mobile | https://readhub.cn/topic/8zEoaoh3Ybj | 🎯 agent-ui | 🔧 daily 2026-12-29 — 在 ChatGPT 手机端描述→即时浏览器预览 iOS 应用，原型循环搬到手机上。 |
+| pydantic-ai v2.85.0：MCP server skills 可延迟加载，子 agent 中途加载仍受 task 控制 | pydantic | 2026-12-29 | agent-framework, mcp, context-management | https://github.com/pydantic/pydantic-ai/releases/tag/v2.85.0 |  | 🔧 daily 2026-12-29 — MCP(include_skills=True) 按需 deferred 加载，压缩期保留 run 级状态。 |
+| WEX × AWS：用 AgentCore 搭共享、带身份感知的 MCP Gateway，约 6,500 人共用 | aws | 2026-12-29 | mcp, gateway, identity | https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/ |  | 🔧 daily 2026-12-29 — 人和 agent 走同一套 Okta 鉴权的 MCP 网关，企业落地的可抄模板。 |
+| Bedrock 基模 EOL 治理：Active→Legacy→EOL 生命周期，把模型退场设计进架构 | aws | 2026-12-29 | model-lifecycle, evaluation, LLMOps | https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/ | [evaluation] | 📖 daily 2026-12-29 — 多数团队把模型当永久资产，Legacy 通知来了才慌；给出设计期就绪做法。 |
 
 ## UI/UX 工具（Agent UI / Workflow UI）
 
