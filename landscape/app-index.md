@@ -1916,6 +1916,11 @@
 | left-on-readme：本地扫 Claude Code / Codex 的落盘聊天，算出你欠了 agent 多少回复、花了多少钱 | rajsb | 2026-12-31 | observability, coding-agent, local-only | https://github.com/rajsb/left-on-readme | 🎯 agent-ui | 🔧 daily 2026-12-31 — 把「你挂了多久、拦了多少次、MCP 哪个没用过」变成一份本地账单。 |
 | Quoting Helen Toner：Gemini 权重若没被偷，Google 就该立刻说清 | — | 2026-12-31 | model-weights, security, disclosure | https://simonwillison.net/2026/Dec/30/helen-toner/ |  | 📖 daily 2026-12-31 — 措辞含糊本身成了信息；权重外泄若成立是领先厂商首例。 |
 | Did My Change Break the Agent?：单次前后对比，52-73% 的「没改」会被判成涨跌 | Tanu Kansal | 2026-12-31 | evals, agent-testing, regression | https://arxiv.org/abs/2612.45641 | [evaluation] | 🔧 daily 2026-12-31 — 28,500 条对话实证：改 prompt 后跑一次 benchmark 的结论基本不可用。（arXiv） |
+| Grok 5 Beta 开放：576k 上下文、推理档位四段，API 限量企业团队 | SpaceXSI | 2027-01-01 | model-release, long-context, tool-calling | https://docs.grok.com/developers/grok-5-beta |  | ⚡ daily 2027-01-01 — 模型名 grok-5-beta；上下文/定价/推理档位官方文档一次写清，beta 半价。 |
+| Grok 5：1.8T 参数 looped transformer，Artificial Analysis 智能指数 60 | SpaceXSI | 2027-01-01 | model-release, benchmark, agentic | https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/ |  | 📖 daily 2027-01-01 — AA-Briefcase 长时 agent 任务 1822 Elo 登顶，幻觉率 6%；工程基准仍落后 Opus 5.6。 |
+| 微软 AI 主管 Mustafa Suleyman：15 条 2027 预测（AGI 时间线/部署） | Microsoft AI | 2027-01-01 | opinion, deployment, agi | https://twitter.com/mustafasuleyman/status/2137942334503370810 |  | 📖 daily 2027-01-01 — 预测「2027 年底 AI 远强于任何人」——与各家部署节奏正面对冲。 |
+| openai/codex #71902：关闭分析与训练后仍上传原始 Git diff（含凭据形内容） | openai | 2027-01-01 | security, privacy, coding-agent | https://github.com/openai/codex/issues/71902 |  | ⚡ daily 2027-01-01 — 26.1218.102019 每轮最多 1MiB 未跟踪文件明文外发；纯 CLI/API key 免波及。 |
+| unkernel：把真 Linux 内核编译成 WebAssembly | Pooya Parsa | 2027-01-01 | sandbox, wasm, agent-runtime | https://simonwillison.net/2026/Dec/31/unkernel/ |  | 🔧 daily 2027-01-01 — agent 沙箱可用 wasm 跑内核，隔离边界比容器更薄，本地可跑。 |
 
 ## UI/UX 工具（Agent UI / Workflow UI）
 
