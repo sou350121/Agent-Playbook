@@ -1926,6 +1926,8 @@
 | OpenAI 承认 Codex 桌面端无视「关闭收集」开关，六个月内持续上传用户代码到服务器 | openai | 2027-01-02 | codex, privacy, coding-agent | https://the-decoder.com |  | ⚡ daily 2027-01-02 — coding agent 的代码外发选项被忽略，仓库敏感度需重评 |
 | 阿里 Qwen-Image-3.5 发布：百轮连改保持像素级一致，10 张参考图融合，原生 RGBA 透明底输出 | alibaba-qwen | 2027-01-02 | qwen-image, image-editing, model-release | https://readhub.cn/topic/8zKJosv7BtE |  | 🔧 daily 2027-01-02 — 图像编辑模型直接对位设计工作流，单张成本低至 8 分钱 |
 | Grok 5 Beta 独立评测：AA 智能指数 60 逼近 Opus 5.6，Terminal-Bench 4.1 从 25% 跳至 68% | spacexsi | 2027-01-02 | grok-5, coding-benchmark, cost | https://the-decoder.com |  | 📖 daily 2027-01-02 — coding 类 agent 任务性价比跃升，知识推理仍落后 15 点 |
+| Anthropic CTO 致歉：Claude 会话标题外发 Sift 逾两年，移动端也曾带位置数据，承诺隐私原则与供应商审计 | anthropic | 2027-01-02 | privacy, agent-security, vendor-audit | https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift |  | ⚡ daily 2027-01-02 — Claude 标题可能原文引用 prompt，企业选型须看供应商审计 |
+| 阿里 Qwen-Image-3.5 发布：百轮连改保持像素级一致，10 张参考图融合，原生 RGBA 透明底输出 | alibaba-qwen | 2027-01-02 | qwen-image, image-editing, model-release | https://readhub.cn/topic/8zKJosv7BtE |  | 🔧 daily 2027-01-02 — 图像编辑模型直接对位设计工作流，单张成本低至 8 分钱 |
 
 ## UI/UX 工具（Agent UI / Workflow UI）
 
