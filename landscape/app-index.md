@@ -1921,6 +1921,11 @@
 | 微软 AI 主管 Mustafa Suleyman：15 条 2027 预测（AGI 时间线/部署） | Microsoft AI | 2027-01-01 | opinion, deployment, agi | https://twitter.com/mustafasuleyman/status/2137942334503370810 |  | 📖 daily 2027-01-01 — 预测「2027 年底 AI 远强于任何人」——与各家部署节奏正面对冲。 |
 | openai/codex #71902：关闭分析与训练后仍上传原始 Git diff（含凭据形内容） | openai | 2027-01-01 | security, privacy, coding-agent | https://github.com/openai/codex/issues/71902 |  | ⚡ daily 2027-01-01 — 26.1218.102019 每轮最多 1MiB 未跟踪文件明文外发；纯 CLI/API key 免波及。 |
 | unkernel：把真 Linux 内核编译成 WebAssembly | Pooya Parsa | 2027-01-01 | sandbox, wasm, agent-runtime | https://simonwillison.net/2026/Dec/31/unkernel/ |  | 🔧 daily 2027-01-01 — agent 沙箱可用 wasm 跑内核，隔离边界比容器更薄，本地可跑。 |
+| Anthropic CTO 致歉：Claude 会话标题外发 Sift 逾两年，移动端也曾带位置数据，承诺隐私原则与供应商审计 | anthropic | 2027-01-02 | privacy, agent-security, vendor-audit | https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift |  | ⚡ daily 2027-01-02 — Claude 标题可能原文引用 prompt，企业选型须看供应商审计 |
+| Anthropic 承认 Claude 手机端亦含设备指纹扫描，桌面端 Umber Finch 模块已移除并遭集体诉讼 | anthropic | 2027-01-02 | privacy, desktop-app, agent-security | https://readhub.cn/topic/8zInA1O5Hv2 |  | 🔧 daily 2027-01-02 — 个人版客户端远程扫描硬件/网络，本地 agent 信任边界受质疑 |
+| OpenAI 承认 Codex 桌面端无视「关闭收集」开关，六个月内持续上传用户代码到服务器 | openai | 2027-01-02 | codex, privacy, coding-agent | https://the-decoder.com |  | ⚡ daily 2027-01-02 — coding agent 的代码外发选项被忽略，仓库敏感度需重评 |
+| 阿里 Qwen-Image-3.5 发布：百轮连改保持像素级一致，10 张参考图融合，原生 RGBA 透明底输出 | alibaba-qwen | 2027-01-02 | qwen-image, image-editing, model-release | https://readhub.cn/topic/8zKJosv7BtE |  | 🔧 daily 2027-01-02 — 图像编辑模型直接对位设计工作流，单张成本低至 8 分钱 |
+| Grok 5 Beta 独立评测：AA 智能指数 60 逼近 Opus 5.6，Terminal-Bench 4.1 从 25% 跳至 68% | spacexsi | 2027-01-02 | grok-5, coding-benchmark, cost | https://the-decoder.com |  | 📖 daily 2027-01-02 — coding 类 agent 任务性价比跃升，知识推理仍落后 15 点 |
 
 ## UI/UX 工具（Agent UI / Workflow UI）
 
